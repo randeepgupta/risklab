@@ -1,37 +1,37 @@
 {
   "reportSchemaVersion": 1,
   "modelVersion": "historical-conditional-v1",
-  "codeRevision": "6dc0fbacd7d5edb293442ac60eb2f69dba9681f1",
+  "codeRevision": "e1a03ce2434f853ff4319d45360f029b429656b5",
   "verification": "Automated input screens only; not independent source verification or evidence of forecast accuracy.",
   "snapshot": {
-    "asOf": "2026-11-06",
-    "capturedAt": "2026-11-15T04:10:52.781049+00:00",
-    "sourceRevision": "3vp0asln8b68uhei9deouvq2aun5gad2",
+    "asOf": "2026-11-20",
+    "capturedAt": "2026-11-29T04:14:13.692142+00:00",
+    "sourceRevision": "7ona56gm9gv289722m49jocti2it3nm9",
     "coverage": {
       "requested": 11524,
-      "covered": 9381,
-      "excluded": 2143,
+      "covered": 9459,
+      "excluded": 2065,
       "directoryCapturedAt": "2026-10-07T02:02:53.190Z"
     }
   },
   "quality": {
     "exclusionCounts": {
-      "insufficient_benchmark_overlap": 32,
-      "insufficient_history": 1090,
-      "missing_corporate_action_price": 17,
-      "no_source_history": 6,
-      "stale_history": 270,
-      "unverified_extreme_return": 728
+      "insufficient_benchmark_overlap": 34,
+      "insufficient_history": 977,
+      "missing_corporate_action_price": 16,
+      "no_source_history": 8,
+      "stale_history": 295,
+      "unverified_extreme_return": 735
     },
-    "quarantinedCount": 728,
+    "quarantinedCount": 735,
     "actionFeeds": {
       "dividend": {
-        "latestEventDate": "2026-11-06",
+        "latestEventDate": "2026-11-20",
         "lagBusinessDays": 5,
         "completeThrough": null
       },
       "split": {
-        "latestEventDate": "2026-11-06",
+        "latestEventDate": "2026-11-20",
         "lagBusinessDays": 5,
         "completeThrough": null
       }
@@ -60,1050 +60,1115 @@
       }
     ],
     "missingPriceObservations": {
-      "AAAC": 26,
-      "AAEQ": 26,
-      "AAOX": 97,
+      "AAAC": 16,
+      "AAEQ": 16,
+      "AAOG": 121,
+      "AAOX": 87,
       "AAPG": 8,
-      "AAUA": 92,
+      "AAUA": 82,
       "ABLV": 5,
-      "ABUF": 101,
-      "ABX": 36,
+      "ABUF": 91,
+      "ABX": 26,
       "ACCL": 2,
-      "ACEP": 12,
-      "ACH": 38,
-      "ACTS": 92,
-      "ACVU": 121,
-      "ACYN": 77,
-      "ACYS": 116,
-      "ADBU": 97,
+      "ACEP": 2,
+      "ACTS": 82,
+      "ACVU": 111,
+      "ACYN": 67,
+      "ACYS": 106,
+      "ADBU": 87,
       "ADSE": 1,
-      "ADXN": 34,
-      "AERO": 2,
-      "AGBK": 68,
-      "AGIG": 26,
-      "AGMB": 63,
+      "AGBK": 58,
+      "AGIG": 16,
+      "AGMB": 53,
+      "AGNT": 116,
       "AHG": 3,
-      "AHRT": 82,
-      "AIB": 92,
-      "AIDX": 72,
-      "AIFC": 121,
-      "AIIA": 61,
-      "AIMS": 68,
-      "AINT": 63,
-      "AIRT": 53,
-      "AIUP": 63,
+      "AHRT": 72,
+      "AIAI": 121,
+      "AIB": 82,
+      "AIDX": 62,
+      "AIFC": 111,
+      "AIIA": 51,
+      "AIMS": 58,
+      "AINT": 53,
+      "AIRT": 50,
+      "AIUP": 53,
       "AKA": 12,
       "AKO.B": 1,
-      "AKTS": 44,
-      "ALIS": 66,
-      "ALMR": 111,
-      "ALOY": 77,
-      "ALP": 116,
-      "AMA": 121,
-      "AMZO": 97,
-      "ANDG": 31,
-      "ANTA": 9,
-      "ANV": 63,
-      "APC": 66,
-      "APHU": 72,
-      "APLM": 10,
+      "AKTS": 34,
+      "ALDB": 121,
+      "ALF": 73,
+      "ALIS": 56,
+      "ALMR": 101,
+      "ALOY": 67,
+      "ALP": 106,
+      "AMA": 111,
+      "AMAU": 121,
+      "AMBO": 10,
+      "AMKL": 116,
+      "AMPU": 116,
+      "AMZO": 87,
+      "ANDG": 21,
+      "ANTA": 8,
+      "ANV": 53,
+      "APC": 56,
+      "APDB": 116,
+      "APHU": 62,
+      "APLM": 11,
       "APWC": 3,
-      "APXT": 27,
-      "AQEC": 12,
+      "APXT": 18,
+      "AQEC": 2,
       "ARBB": 5,
-      "ARIS": 70,
-      "ARKD": 38,
-      "ARKI": 101,
-      "ARKR": 32,
+      "ARIS": 60,
+      "ARKD": 28,
+      "ARKI": 91,
       "ARL": 2,
-      "ARLI": 101,
-      "ARMY": 101,
+      "ARLI": 91,
+      "ARMY": 91,
       "ARTW": 1,
-      "ARWG": 39,
-      "ARXS": 111,
-      "ASMU": 68,
-      "ASTN": 63,
-      "ATCL": 72,
-      "ATCX": 44,
+      "ARWG": 29,
+      "ARXS": 101,
+      "ASMU": 58,
+      "ATC": 117,
+      "ATCL": 62,
+      "ATCX": 34,
       "ATHR": 2,
-      "ATXG": 8,
-      "AUAU": 26,
+      "ATXG": 9,
+      "AUAU": 16,
       "AUBN": 25,
       "AURE": 1,
-      "AVEX": 111,
-      "AVLN": 121,
-      "AVOS": 82,
-      "AVRY": 53,
-      "AVTM": 63,
-      "AVX": 5,
-      "AXIN": 44,
-      "BABU": 68,
-      "BACC": 12,
-      "BAIV": 77,
-      "BALQ": 21,
+      "AV": 116,
+      "AVEX": 101,
+      "AVLN": 111,
+      "AVOS": 72,
+      "AVRY": 43,
+      "AVTM": 53,
+      "AXIN": 41,
+      "AYA": 116,
+      "BABU": 58,
+      "BACC": 11,
+      "BAIV": 67,
+      "BALQ": 11,
       "BAOS": 2,
-      "BAVA": 111,
-      "BBHL": 12,
-      "BBHM": 12,
-      "BCEM": 106,
-      "BCFN": 31,
+      "BAVA": 101,
+      "BAY": 116,
+      "BBHL": 2,
+      "BBHM": 2,
+      "BCEM": 96,
+      "BCFN": 21,
       "BCG": 1,
-      "BCGD": 31,
-      "BCGS": 87,
-      "BCHT": 77,
-      "BCPL": 49,
-      "BCSM": 31,
-      "BCSS": 26,
-      "BCTK": 31,
-      "BDCI": 39,
-      "BDL": 35,
-      "BEAG": 14,
-      "BEDY": 26,
-      "BESO": 116,
-      "BESS": 72,
-      "BETA": 2,
-      "BFEW": 106,
-      "BFJA": 49,
-      "BFXU": 106,
-      "BGDE": 121,
+      "BCGD": 21,
+      "BCGS": 77,
+      "BCHT": 67,
+      "BCPL": 39,
+      "BCSM": 21,
+      "BCSS": 17,
+      "BCTK": 21,
+      "BDCI": 41,
+      "BDL": 34,
+      "BEAG": 15,
+      "BEDY": 16,
+      "BESO": 106,
+      "BESS": 62,
+      "BFEW": 96,
+      "BFJA": 39,
+      "BFXU": 96,
+      "BGDE": 111,
       "BGIN": 2,
       "BGLC": 3,
-      "BGM": 5,
-      "BHDG": 92,
-      "BIDG": 31,
-      "BITW": 26,
-      "BIXI": 89,
-      "BKFI": 49,
-      "BKMI": 49,
-      "BKMS": 49,
-      "BLDX": 63,
-      "BLLN": 2,
+      "BHDG": 82,
+      "BHYP": 121,
+      "BIDG": 21,
+      "BIOY": 116,
+      "BITW": 16,
+      "BIXI": 81,
+      "BKFI": 39,
+      "BKMI": 39,
+      "BKMS": 39,
+      "BLCK": 116,
+      "BLDX": 53,
+      "BLRK": 97,
       "BLUW": 45,
       "BLZR": 22,
-      "BMM": 58,
-      "BMNZ": 7,
-      "BMOP": 49,
-      "BNDP": 21,
+      "BMM": 48,
+      "BMOP": 39,
+      "BNDP": 11,
       "BNR": 1,
-      "BOBS": 63,
+      "BOBS": 53,
+      "BOT": 121,
       "BOTJ": 1,
-      "BPRE": 31,
-      "BPRO": 53,
+      "BPRE": 21,
+      "BPRO": 43,
       "BRAG": 1,
-      "BRBI": 66,
-      "BREE": 82,
-      "BRES": 63,
+      "BRBI": 69,
+      "BREE": 72,
+      "BRES": 53,
+      "BREW": 116,
       "BRFH": 6,
       "BRIA": 3,
-      "BRIB": 92,
-      "BRID": 21,
+      "BRIB": 82,
+      "BRID": 22,
+      "BRUN": 121,
       "BSBK": 2,
-      "BTGO": 53,
-      "BTOT": 26,
-      "BUDA": 46,
-      "BUFE": 106,
+      "BTGO": 43,
+      "BTOT": 16,
+      "BUDA": 36,
+      "BUFE": 96,
       "BUUU": 3,
-      "BYFC": 22,
-      "CABR": 7,
-      "CABZ": 49,
-      "CAGE": 111,
-      "CAIQ": 12,
-      "CALY": 49,
-      "CBC": 12,
-      "CBOX": 111,
+      "BUYB": 116,
+      "BXDC": 121,
+      "BYFC": 19,
+      "BZZ": 116,
+      "CABZ": 39,
+      "CAGE": 101,
+      "CAIQ": 2,
+      "CALY": 39,
+      "CATG": 121,
+      "CBC": 2,
+      "CBOT": 116,
+      "CBOX": 101,
+      "CBRG": 121,
+      "CBRS": 121,
       "CCEC": 4,
       "CCEL": 1,
-      "CCII": 29,
+      "CCII": 33,
       "CCM": 9,
-      "CCOM": 65,
-      "CCRP": 26,
-      "CD": 7,
-      "CDNL": 26,
+      "CCOM": 55,
+      "CCRP": 16,
       "CDTG": 1,
       "CEPF": 5,
-      "CHNL": 101,
-      "CHNU": 101,
-      "CIG.C": 8,
-      "CITR": 21,
-      "CKX": 44,
-      "CLBR": 111,
-      "CLIM": 85,
-      "CLNK": 49,
+      "CEPV": 51,
+      "CHNL": 91,
+      "CHNR": 6,
+      "CHNU": 91,
+      "CHRN": 116,
+      "CIEG": 121,
+      "CIG.C": 9,
+      "CITR": 11,
+      "CLBR": 101,
+      "CLIM": 75,
+      "CLNK": 39,
+      "CLOO": 116,
       "CLPS": 1,
-      "CLST": 12,
-      "CMAY": 121,
-      "CMBO": 2,
+      "CLST": 13,
+      "CLUB": 116,
+      "CMAG": 116,
+      "CMAY": 111,
       "CMCM": 1,
-      "CMTV": 63,
-      "CNET": 5,
-      "CNF": 5,
-      "CNTN": 72,
-      "COAG": 121,
-      "COE": 10,
-      "COHX": 72,
-      "COMD": 68,
-      "CONX": 12,
-      "COPZ": 72,
-      "CORB": 7,
-      "COZX": 2,
-      "CPBI": 21,
+      "CMTV": 53,
+      "CNET": 4,
+      "CNF": 6,
+      "CNTN": 62,
+      "COAG": 111,
+      "COE": 6,
+      "COHH": 121,
+      "COHX": 62,
+      "COMD": 58,
+      "CONX": 2,
+      "COPZ": 62,
       "CPHC": 22,
-      "CRAC": 71,
-      "CRDD": 101,
-      "CRDX": 101,
-      "CRUX": 92,
-      "CRXP": 26,
-      "CRY": 117,
+      "CQTM": 116,
+      "CRDD": 91,
+      "CRDX": 91,
+      "CRUX": 82,
+      "CRXP": 16,
+      "CRY": 107,
       "CSBR": 1,
-      "CSEX": 7,
-      "CSHR": 101,
-      "CSIO": 26,
-      "CSSD": 26,
-      "CTAP": 26,
-      "CTW": 5,
-      "CUB": 52,
+      "CSHR": 91,
+      "CSIO": 16,
+      "CSSD": 16,
+      "CTAP": 16,
+      "CTMA": 116,
+      "CTW": 7,
+      "CUB": 49,
       "CURX": 1,
       "CVR": 17,
-      "CVSA": 77,
-      "CWY": 111,
-      "CYAB": 97,
-      "CYPH": 7,
-      "DAAQ": 9,
-      "DAMD": 7,
-      "DANA": 21,
-      "DCH": 63,
-      "DDDD": 87,
-      "DDFA": 101,
-      "DDFD": 21,
-      "DDFF": 63,
-      "DDFJ": 39,
-      "DDFM": 82,
-      "DDFN": 2,
-      "DDFY": 121,
-      "DDNQ": 39,
-      "DDSQ": 39,
-      "DDTA": 101,
-      "DDTD": 21,
-      "DDTF": 63,
-      "DDTJ": 39,
-      "DDTM": 82,
-      "DDTN": 2,
-      "DDTY": 121,
-      "DDV": 7,
-      "DDX": 2,
-      "DDXX": 7,
-      "DETX": 116,
-      "DFMC": 92,
-      "DFTT": 7,
-      "DFTX": 49,
-      "DGAP": 116,
-      "DGJA": 53,
-      "DLFE": 77,
-      "DLNV": 16,
+      "CVSA": 67,
+      "CWY": 101,
+      "DAAQ": 10,
+      "DANA": 11,
+      "DCH": 53,
+      "DDDD": 77,
+      "DDFA": 91,
+      "DDFD": 11,
+      "DDFF": 53,
+      "DDFJ": 29,
+      "DDFM": 72,
+      "DDFY": 111,
+      "DDNQ": 29,
+      "DDSQ": 29,
+      "DDTA": 91,
+      "DDTD": 11,
+      "DDTF": 53,
+      "DDTJ": 29,
+      "DDTM": 72,
+      "DDTY": 111,
+      "DETX": 106,
+      "DFMC": 82,
+      "DFTX": 39,
+      "DGAP": 106,
+      "DGJA": 43,
+      "DIPR": 116,
+      "DLFE": 67,
+      "DLNV": 6,
       "DLPN": 1,
-      "DLUX": 101,
-      "DMAA": 36,
-      "DMII": 42,
-      "DMRA": 87,
-      "DOO": 21,
-      "DPRE": 111,
-      "DRAM": 101,
+      "DLUX": 91,
+      "DMII": 32,
+      "DMRA": 77,
+      "DNMX": 44,
+      "DOCK": 116,
+      "DOO": 11,
+      "DPRE": 101,
+      "DRAM": 91,
+      "DRDB": 29,
       "DRIO": 1,
-      "DSCO": 63,
-      "DTCX": 31,
+      "DSCO": 53,
+      "DSWL": 1,
+      "DTCX": 21,
       "DTF": 5,
-      "DUTY": 106,
-      "DVGR": 21,
-      "DVVY": 92,
-      "EART": 82,
+      "DUKR": 121,
+      "DUSG": 116,
+      "DUTY": 96,
+      "DVGR": 11,
+      "DVVY": 82,
+      "EART": 72,
       "EBON": 3,
-      "EDGQ": 72,
-      "EDGX": 72,
-      "EDRY": 8,
-      "EEE": 58,
-      "EFOR": 116,
-      "EHCC": 101,
-      "EHLD": 4,
-      "EIKN": 63,
-      "ELE": 16,
-      "ELLO": 35,
-      "ELMT": 116,
+      "EDGQ": 62,
+      "EDGX": 62,
+      "EDRY": 7,
+      "EEE": 48,
+      "EFOR": 106,
+      "EHCC": 91,
+      "EHLD": 3,
+      "EIKN": 53,
+      "ELE": 6,
+      "ELMT": 106,
       "ELOG": 2,
-      "ELTK": 12,
+      "ELTK": 13,
       "ELVR": 1,
-      "ELWT": 5,
-      "EMAT": 44,
-      "EMBJ": 2,
-      "EMET": 68,
-      "EMFI": 116,
-      "ENHI": 87,
-      "ENHU": 2,
-      "ENJ": 44,
-      "EPAI": 31,
-      "EQPT": 53,
-      "ESBG": 12,
-      "ESIM": 31,
-      "ETFT": 21,
-      "ETHB": 87,
-      "EUHY": 2,
-      "EUIG": 2,
+      "ELWT": 3,
+      "EMAT": 34,
+      "EMET": 58,
+      "EMFI": 106,
+      "EMMY": 116,
+      "ENHA": 116,
+      "ENHI": 77,
+      "EPAI": 21,
+      "EQPT": 43,
+      "EQS": 12,
+      "EROK": 121,
+      "ESBG": 2,
+      "ESIM": 21,
+      "ETFT": 11,
+      "ETHB": 77,
+      "EUV": 116,
       "EVAC": 3,
-      "EXEQ": 68,
-      "EXOZ": 4,
-      "FAAA": 68,
-      "FABC": 121,
-      "FACT": 38,
-      "FCLO": 68,
-      "FCRS": 13,
-      "FDIQ": 77,
-      "FDRS": 39,
-      "FDRX": 49,
+      "EVOX": 80,
+      "EXEQ": 58,
+      "EXOZ": 3,
+      "EXYN": 121,
+      "EYES": 116,
+      "FAAA": 58,
+      "FABC": 111,
+      "FACT": 33,
+      "FCLO": 58,
+      "FCRS": 3,
+      "FDIQ": 67,
+      "FDRS": 29,
+      "FDRX": 39,
       "FDSB": 2,
-      "FEBO": 10,
-      "FEMD": 58,
-      "FEMG": 121,
-      "FEMV": 121,
-      "FENG": 5,
-      "FERA": 66,
-      "FFF": 31,
-      "FISV": 7,
-      "FIYY": 122,
+      "FEBO": 12,
+      "FEMD": 48,
+      "FEMG": 111,
+      "FEMV": 111,
+      "FENG": 7,
+      "FERA": 62,
+      "FFF": 21,
+      "FINY": 116,
+      "FIYY": 112,
       "FKWL": 6,
-      "FLNA": 87,
-      "FLXI": 77,
-      "FMTL": 2,
+      "FLNA": 77,
+      "FLXI": 67,
       "FMY": 1,
-      "FNRN": 116,
-      "FNUC": 92,
-      "FPS": 63,
-      "FRGN": 21,
-      "FRWD": 49,
-      "FSEG": 121,
-      "FSEV": 121,
-      "FSML": 26,
-      "FSOL": 12,
-      "FSSL": 7,
-      "FTHB": 92,
-      "FTMA": 7,
-      "FTMN": 7,
-      "FTNJ": 7,
-      "FTOH": 7,
-      "FTPA": 7,
-      "FTW": 2,
+      "FNRN": 106,
+      "FNUC": 82,
+      "FPS": 53,
+      "FRGN": 11,
+      "FRVO": 121,
+      "FRWD": 39,
+      "FSEG": 111,
+      "FSEV": 111,
+      "FSML": 16,
+      "FSOL": 2,
+      "FTHB": 82,
       "FUSB": 4,
-      "FWDI": 7,
-      "GARA": 35,
-      "GARY": 35,
-      "GAVA": 87,
-      "GBHI": 12,
+      "GARA": 25,
+      "GARY": 25,
+      "GASZ": 116,
+      "GAVA": 77,
+      "GBHI": 2,
       "GBLI": 20,
-      "GDHG": 4,
-      "GDOG": 16,
-      "GDT": 53,
+      "GDEV": 35,
+      "GDOG": 6,
+      "GDT": 43,
       "GDTC": 3,
-      "GENB": 77,
-      "GENZ": 106,
-      "GEVG": 31,
-      "GGTL": 31,
-      "GIGM": 6,
+      "GENB": 67,
+      "GENZ": 96,
+      "GEVG": 21,
+      "GGTL": 21,
+      "GIGM": 9,
       "GIW": 34,
-      "GLDN": 72,
-      "GLNK": 21,
-      "GLOO": 12,
-      "GLWG": 87,
-      "GMEX": 87,
+      "GLAM": 116,
+      "GLDN": 62,
+      "GLNK": 11,
+      "GLOO": 2,
+      "GLWG": 77,
+      "GMEX": 77,
       "GMEY": 1,
       "GMHS": 1,
-      "GMTL": 97,
-      "GOAI": 58,
-      "GOLD": 17,
-      "GOLS": 39,
-      "GOU": 21,
-      "GPGI": 53,
-      "GRAG": 26,
+      "GMRS": 121,
+      "GMTL": 87,
+      "GNMX": 116,
+      "GOAI": 48,
+      "GOLD": 7,
+      "GOLS": 29,
+      "GOU": 11,
+      "GOVM": 121,
+      "GPGI": 43,
+      "GRAG": 16,
       "GRAN": 9,
-      "GRDX": 21,
+      "GRDX": 11,
       "GRF": 61,
-      "GRNI": 12,
-      "GRNJ": 12,
+      "GRNI": 2,
+      "GRNJ": 2,
       "GRNQ": 5,
-      "GSGO": 12,
-      "GSUI": 72,
-      "GSWO": 63,
-      "GTEN": 50,
-      "GTN.A": 46,
-      "GTOH": 77,
-      "GTOP": 26,
-      "GTOQ": 77,
-      "GURE": 22,
-      "GUSE": 12,
-      "GVLE": 12,
-      "GXRP": 16,
-      "HAKY": 53,
-      "HBNB": 17,
-      "HBRD": 77,
-      "HCAC": 91,
-      "HEFT": 12,
-      "HELP": 44,
-      "HEMI": 31,
-      "HERE": 7,
-      "HMH": 101,
-      "HMYY": 21,
+      "GSGO": 2,
+      "GSUI": 62,
+      "GSWO": 53,
+      "GTEN": 53,
+      "GTN.A": 42,
+      "GTND": 121,
+      "GTOH": 67,
+      "GTOP": 16,
+      "GTOQ": 67,
+      "GURE": 16,
+      "GUSE": 2,
+      "GVLE": 2,
+      "GXRP": 6,
+      "HAKY": 43,
+      "HAWK": 116,
+      "HBNB": 18,
+      "HBRD": 67,
+      "HCAC": 82,
+      "HCMA": 54,
+      "HEFT": 2,
+      "HELP": 34,
+      "HEMI": 21,
+      "HMAY": 116,
+      "HMH": 91,
+      "HMYY": 11,
       "HNNA": 1,
-      "HODU": 12,
-      "HSLV": 87,
+      "HODU": 2,
+      "HSLV": 77,
       "HTLM": 33,
       "HTOO": 1,
-      "HTT": 35,
+      "HTT": 25,
       "HUDI": 1,
       "HUHU": 2,
       "HUIZ": 2,
-      "HYGM": 116,
-      "HYNE": 21,
-      "IALT": 26,
-      "IBCB": 97,
-      "IBFR": 77,
-      "IBGC": 97,
-      "IBGM": 97,
-      "IBHM": 97,
-      "IBIM": 97,
-      "IBMU": 97,
-      "IBMV": 97,
-      "IBMW": 106,
-      "IBMX": 111,
-      "IBTR": 97,
-      "ICPI": 12,
-      "IDVY": 68,
+      "HULL": 116,
+      "HYGM": 106,
+      "HYNE": 11,
+      "IALT": 16,
+      "IBCB": 87,
+      "IBFR": 67,
+      "IBGC": 87,
+      "IBGM": 87,
+      "IBHM": 87,
+      "IBIM": 87,
+      "IBMU": 87,
+      "IBMV": 87,
+      "IBMW": 96,
+      "IBMX": 101,
+      "IBTR": 87,
+      "ICPI": 2,
+      "IDMY": 116,
+      "IDVY": 58,
       "IFBD": 8,
-      "IFLN": 77,
-      "IFLR": 12,
+      "IFLN": 67,
+      "IFLR": 2,
       "IGGY": 1,
       "IH": 2,
-      "ILAG": 26,
-      "IMTG": 77,
-      "IMVP": 77,
-      "INCR": 1,
-      "IND": 16,
-      "INDQ": 101,
-      "INDZ": 72,
-      "INFQ": 72,
-      "INLX": 59,
+      "ILAG": 27,
+      "IMTG": 67,
+      "IMVP": 67,
+      "INCR": 2,
+      "IND": 6,
+      "INDQ": 91,
+      "INDZ": 62,
+      "INFQ": 62,
+      "INLX": 57,
       "IONR": 1,
-      "IOYY": 2,
-      "IPB": 73,
+      "IPB": 74,
       "IPM": 3,
-      "IPX": 2,
-      "IQMM": 72,
+      "IQMM": 62,
       "IQSZ": 1,
-      "ISBG": 53,
-      "ISSB": 53,
-      "IVEP": 106,
-      "IVSI": 26,
-      "IVSS": 21,
-      "IVSX": 72,
-      "JA": 72,
-      "JACS": 62,
-      "JAN": 92,
-      "JANI": 63,
+      "ISBG": 43,
+      "ISSB": 43,
+      "IVEP": 96,
+      "IVSI": 16,
+      "IVSS": 11,
+      "IVSX": 62,
+      "JA": 62,
+      "JACS": 59,
+      "JADB": 116,
+      "JAN": 82,
+      "JANI": 53,
       "JCTC": 1,
-      "JELH": 116,
-      "JELM": 116,
-      "JF": 49,
-      "JFU": 19,
+      "JELH": 106,
+      "JELM": 106,
+      "JF": 39,
+      "JFU": 22,
       "JG": 9,
-      "JHDG": 103,
-      "JIDE": 58,
+      "JHDG": 93,
+      "JIDE": 48,
       "JL": 6,
-      "JMMF": 26,
-      "JPO": 82,
-      "JUDO": 97,
-      "KAMO": 31,
-      "KBFR": 77,
+      "JMMF": 16,
+      "JOUL": 116,
+      "JPO": 72,
+      "JUDB": 116,
+      "JUDO": 87,
+      "KAMO": 21,
+      "KBFR": 67,
       "KBSX": 2,
       "KCHV": 64,
-      "KCOP": 68,
-      "KDVD": 26,
-      "KEEL": 106,
+      "KCOP": 58,
+      "KDVD": 16,
+      "KEEL": 96,
       "KEQU": 3,
       "KFFB": 34,
-      "KFII": 77,
-      "KIQQ": 44,
-      "KLAG": 31,
-      "KLRA": 111,
-      "KOYN": 29,
-      "KPHO": 21,
-      "KRKR": 9,
-      "KRSP": 39,
-      "KRYP": 63,
-      "KUST": 44,
-      "KWIN": 2,
-      "KYNB": 44,
-      "LBTYB": 57,
+      "KIQQ": 34,
+      "KLAG": 21,
+      "KLRA": 101,
+      "KMCA": 116,
+      "KPHO": 11,
+      "KRKR": 8,
+      "KRSP": 31,
+      "KRYP": 53,
+      "KUST": 34,
+      "KYC": 116,
+      "KYNB": 34,
+      "LATR": 116,
+      "LBTYB": 50,
       "LCFY": 2,
-      "LCO": 44,
-      "LEUX": 72,
+      "LCO": 34,
+      "LEND": 121,
+      "LEUX": 62,
       "LFWD": 1,
-      "LIFE": 58,
+      "LIFE": 48,
       "LIQT": 1,
       "LITB": 2,
-      "LITX": 58,
-      "LITZ": 116,
+      "LITX": 48,
+      "LITZ": 106,
       "LIVE": 5,
-      "LKSP": 70,
-      "LMRI": 26,
-      "LNOK": 53,
-      "LONA": 49,
-      "LQDM": 116,
+      "LKFT": 116,
+      "LKSP": 71,
+      "LMRI": 16,
+      "LNOK": 43,
+      "LOHA": 121,
+      "LONA": 39,
+      "LPBB": 84,
+      "LQDM": 106,
+      "LQID": 121,
+      "LRE": 13,
       "LSBK": 2,
-      "LSE": 5,
-      "LTAX": 49,
-      "LUD": 10,
-      "LULG": 2,
-      "LUNL": 49,
-      "LVIG": 87,
-      "LVLN": 12,
+      "LSE": 7,
+      "LTAX": 39,
+      "LUD": 12,
+      "LUNL": 39,
+      "LVIG": 77,
+      "LVLN": 2,
       "MAAS": 2,
-      "MAAY": 2,
-      "MACI": 62,
-      "MAIR": 111,
-      "MAKO": 101,
-      "MANE": 63,
-      "MARS": 82,
-      "MATE": 31,
-      "MAUG": 121,
-      "MAYC": 121,
-      "MBBA": 58,
-      "MBBC": 37,
-      "MBVI": 45,
+      "MAIR": 101,
+      "MAKO": 91,
+      "MANE": 53,
+      "MARS": 72,
+      "MATE": 21,
+      "MAUG": 111,
+      "MAYC": 111,
+      "MBBA": 48,
+      "MBBC": 38,
+      "MBVI": 46,
       "MCGA": 1,
-      "MCVT": 97,
-      "MDA": 87,
-      "MDBH": 16,
+      "MCVT": 87,
+      "MDA": 77,
+      "MDBH": 18,
       "MDIA": 2,
-      "MDLN": 31,
-      "MEMA": 31,
-      "MEMY": 53,
-      "MFEB": 121,
+      "MDLN": 21,
+      "MEMA": 21,
+      "MESH": 93,
+      "MFEB": 111,
       "MFI": 17,
-      "MFIG": 26,
-      "MFMO": 26,
-      "MFVL": 26,
-      "MHIG": 116,
-      "MHIP": 116,
-      "MICC": 26,
-      "MIGO": 77,
-      "MINE": 58,
-      "MINY": 77,
+      "MFIG": 16,
+      "MFMO": 16,
+      "MFVL": 16,
+      "MGYR": 18,
+      "MHIG": 106,
+      "MHIP": 106,
+      "MICC": 16,
+      "MIGO": 67,
+      "MINE": 48,
+      "MINY": 67,
       "MKC.V": 2,
-      "MKLY": 45,
-      "MLPI": 29,
-      "MMAY": 121,
-      "MMED": 82,
-      "MMK": 68,
-      "MMMA": 31,
-      "MNVR": 121,
-      "MNVT": 92,
-      "MNZL": 12,
+      "MKLY": 44,
+      "MLAA": 107,
+      "MLPI": 19,
+      "MMAY": 111,
+      "MMED": 72,
+      "MMK": 58,
+      "MMMA": 21,
+      "MNVR": 111,
+      "MNVT": 82,
+      "MNZL": 2,
+      "MOBI": 116,
       "MOGU": 12,
-      "MPT": 63,
-      "MPWX": 116,
-      "MRDN": 82,
-      "MRLN": 92,
-      "MRSH": 49,
-      "MSC": 21,
-      "MSLE": 63,
-      "MSST": 12,
+      "MOLN": 29,
+      "MPT": 53,
+      "MPWX": 106,
+      "MRDN": 72,
+      "MRLN": 82,
+      "MRSH": 39,
+      "MSC": 20,
+      "MSLE": 53,
+      "MSR": 121,
+      "MSST": 2,
       "MTEX": 9,
       "MTR": 1,
       "MUNA": 3,
-      "MUYY": 111,
-      "MWG": 14,
-      "MWH": 68,
+      "MUYY": 101,
+      "MWG": 15,
+      "MWH": 58,
       "MXC": 3,
-      "MXE": 27,
-      "MYHA": 77,
-      "MYHB": 77,
-      "MYHC": 77,
-      "MYHD": 77,
-      "MYHE": 77,
-      "NASA": 101,
-      "NBFR": 77,
-      "NBIE": 87,
-      "NEHI": 21,
-      "NETG": 12,
+      "MXE": 30,
+      "MYHA": 67,
+      "MYHB": 67,
+      "MYHC": 67,
+      "MYHD": 67,
+      "MYHE": 67,
+      "NASA": 91,
+      "NBFR": 67,
+      "NBIE": 77,
+      "NEHI": 11,
+      "NETG": 2,
       "NFE": 1,
-      "NFRX": 58,
-      "NGEN": 44,
-      "NGHT": 106,
-      "NHP": 116,
-      "NIOG": 31,
-      "NLSI": 26,
+      "NFRX": 48,
+      "NGEN": 34,
+      "NGHT": 96,
+      "NHP": 106,
+      "NICM": 106,
+      "NICO": 116,
+      "NIOG": 21,
+      "NISM": 121,
+      "NLSI": 16,
       "NOEM": 78,
-      "NOEQ": 97,
-      "NPAC": 24,
-      "NPFE": 87,
-      "NSRX": 11,
-      "NSYS": 7,
-      "NTSD": 92,
-      "NUCL": 77,
-      "NUGY": 12,
-      "NUKX": 82,
+      "NOEQ": 87,
+      "NPAC": 23,
+      "NPFE": 77,
+      "NSRX": 9,
+      "NSYS": 5,
+      "NTSD": 82,
+      "NUCL": 67,
+      "NUGY": 2,
+      "NUKX": 72,
       "NVA": 18,
-      "NVIT": 12,
+      "NVIT": 2,
       "NVNO": 2,
       "NVRI": 1,
       "NVX": 1,
-      "NWAX": 58,
+      "NWAX": 48,
       "NYC": 10,
-      "NYM": 7,
-      "NYSX": 97,
-      "OAKG": 26,
-      "OAKI": 26,
-      "OBTC": 31,
-      "ODTE": 101,
+      "NYNY": 116,
+      "NYSX": 87,
+      "NYYY": 121,
+      "OAKG": 16,
+      "OAKI": 16,
+      "OBTC": 21,
+      "OCDB": 116,
+      "ODDZ": 116,
+      "ODTE": 91,
+      "ODTX": 116,
       "ODYS": 1,
-      "OFRM": 63,
-      "OGC": 106,
-      "ONEH": 58,
-      "OPLN": 35,
-      "ORBX": 111,
-      "ORCS": 12,
-      "ORCU": 12,
-      "ORIO": 39,
-      "OSG": 10,
+      "OFRM": 53,
+      "OGC": 96,
+      "ONEH": 48,
+      "ONT": 116,
+      "OPLN": 25,
+      "ORBX": 101,
+      "ORCS": 2,
+      "ORCU": 2,
+      "ORIO": 29,
       "OTGA": 47,
-      "P": 110,
-      "PACH": 61,
-      "PARK": 21,
-      "PATX": 49,
-      "PAYH": 39,
-      "PAYM": 39,
-      "PAYP": 87,
-      "PBEU": 16,
-      "PBOG": 16,
-      "PBPH": 16,
-      "PCAP": 43,
-      "PCPI": 106,
-      "PDC": 53,
-      "PDCC": 3,
-      "PFDE": 39,
-      "PFOE": 39,
-      "PFX": 73,
-      "PICS": 58,
-      "PIEL": 35,
+      "P": 100,
+      "PACH": 59,
+      "PAII": 81,
+      "PARK": 11,
+      "PATX": 39,
+      "PAYH": 29,
+      "PAYM": 29,
+      "PAYP": 77,
+      "PBEU": 6,
+      "PBOG": 6,
+      "PBPH": 6,
+      "PCAP": 45,
+      "PCEB": 116,
+      "PCPI": 96,
+      "PDC": 43,
+      "PDCC": 2,
+      "PETZ": 6,
+      "PFDE": 29,
+      "PFOE": 29,
+      "PFX": 74,
+      "PICS": 48,
+      "PIEL": 25,
       "PLBL": 22,
-      "PLGI": 26,
-      "PLUL": 49,
+      "PLGI": 16,
+      "PLGO": 121,
+      "PLUL": 39,
       "PLUR": 2,
       "PLUT": 38,
-      "PMDE": 21,
-      "PMNV": 2,
+      "PMDE": 11,
       "PMTR": 19,
-      "PPHC": 58,
-      "PQUS": 77,
-      "PRAB": 87,
+      "POLE": 26,
+      "PPHC": 48,
+      "PQUS": 67,
+      "PRAB": 77,
       "PRHI": 4,
-      "PRMR": 26,
+      "PRMR": 16,
       "PROV": 1,
-      "PRTO": 97,
-      "PS": 121,
-      "PSUS": 121,
+      "PRTO": 87,
+      "PS": 111,
+      "PSAI": 116,
+      "PSUS": 111,
       "PTHS": 2,
-      "PTOR": 103,
+      "PTNT": 116,
       "PULM": 1,
-      "PURR": 21,
+      "PURR": 11,
       "PW": 2,
-      "PYPU": 97,
-      "PZIV": 101,
-      "PZLV": 101,
-      "QBIF": 101,
-      "QBIV": 101,
-      "QBKF": 101,
-      "QBKV": 101,
-      "QBQF": 101,
-      "QBQV": 101,
-      "QBSV": 101,
-      "QBY": 16,
-      "QEW": 92,
-      "QFHD": 49,
-      "QFRD": 49,
+      "PYPU": 87,
+      "PZIV": 91,
+      "PZLV": 91,
+      "QBIF": 91,
+      "QBIV": 91,
+      "QBKF": 91,
+      "QBKV": 91,
+      "QBQF": 91,
+      "QBQV": 91,
+      "QBSV": 91,
+      "QBY": 6,
+      "QEW": 82,
+      "QFHD": 39,
+      "QFRD": 39,
       "QIS": 1,
-      "QNC": 77,
-      "QQMY": 121,
-      "QSOL": 31,
-      "QTAC": 31,
-      "QTI": 58,
-      "QVMT": 77,
-      "QXL": 121,
-      "RAAR": 68,
-      "RAAY": 68,
+      "QMY": 116,
+      "QNC": 67,
+      "QQMY": 111,
+      "QSEA": 53,
+      "QSOL": 21,
+      "QTAC": 21,
+      "QTI": 48,
+      "QVMT": 67,
+      "QVOL": 121,
+      "QXL": 111,
+      "RAAR": 58,
+      "RAAY": 58,
       "RAC": 52,
-      "RCLR": 68,
-      "RCLY": 68,
-      "REED": 21,
-      "REFA": 24,
-      "REGS": 92,
-      "REMC": 26,
-      "RESM": 26,
-      "REXC": 111,
+      "RCLR": 58,
+      "RCLY": 58,
+      "RDAG": 51,
+      "REA": 116,
+      "REED": 11,
+      "REFA": 14,
+      "REGS": 82,
+      "REMC": 16,
+      "RESM": 16,
+      "REXC": 101,
       "RGS": 1,
-      "RGYY": 16,
-      "RISE": 114,
-      "RJET": 16,
-      "RKNG": 53,
-      "RKSG": 106,
+      "RGYY": 6,
+      "RISE": 104,
+      "RJET": 6,
+      "RKNG": 43,
+      "RKSG": 96,
       "RMCO": 1,
-      "RMIX": 106,
-      "RMME": 21,
-      "RMRC": 77,
+      "RMIX": 96,
+      "RMME": 11,
+      "RMRC": 67,
       "RNAZ": 3,
-      "ROC": 72,
-      "ROCQ": 92,
-      "ROCY": 92,
-      "RONB": 31,
-      "RPC": 68,
-      "RTYY": 21,
-      "RVI": 81,
-      "RWEM": 36,
-      "RWIN": 106,
-      "RWLC": 35,
-      "RYZ": 77,
-      "SAAQ": 106,
-      "SAIH": 17,
-      "SANG": 25,
+      "ROC": 62,
+      "ROCQ": 82,
+      "ROCY": 82,
+      "RONB": 21,
+      "RPC": 58,
+      "RSIT": 116,
+      "RTB": 121,
+      "RTYY": 11,
+      "RVI": 71,
+      "RWEM": 26,
+      "RWIN": 96,
+      "RWLC": 25,
+      "RYZ": 67,
+      "SAAQ": 98,
+      "SAIH": 15,
+      "SANG": 23,
       "SAPH": 2,
-      "SASS": 82,
-      "SBMT": 121,
-      "SCEP": 26,
-      "SCMC": 26,
-      "SCNM": 26,
+      "SASS": 72,
+      "SBMT": 111,
+      "SCEP": 16,
+      "SCMC": 16,
+      "SCMY": 116,
+      "SCNM": 16,
       "SCOR": 3,
-      "SCSB": 101,
-      "SCUB": 101,
-      "SCZM": 53,
-      "SDMF": 72,
-      "SECU": 58,
-      "SEMY": 12,
+      "SCSB": 91,
+      "SCUB": 91,
+      "SCZM": 43,
+      "SDMF": 62,
+      "SECU": 48,
+      "SEMY": 2,
+      "SFBC": 1,
       "SFHG": 2,
-      "SFTX": 21,
-      "SFWL": 16,
-      "SGP": 63,
-      "SGRW": 49,
-      "SHAZ": 72,
-      "SIOO": 26,
+      "SFTX": 11,
+      "SFWL": 17,
+      "SGP": 53,
+      "SGRW": 39,
+      "SHAZ": 62,
+      "SIMA": 70,
+      "SIOO": 16,
       "SLNG": 1,
-      "SLVX": 72,
-      "SMOX": 21,
-      "SMRF": 72,
-      "SNAG": 31,
-      "SOEZ": 21,
-      "SOFA": 68,
-      "SOLC": 12,
-      "SOLM": 2,
+      "SLVX": 62,
+      "SMCP": 121,
+      "SMOX": 11,
+      "SMRF": 62,
+      "SNAG": 21,
+      "SNDG": 121,
+      "SNTG": 1,
+      "SOEZ": 11,
+      "SOFA": 58,
+      "SOLC": 2,
       "SOUL": 17,
-      "SPCI": 87,
-      "SPCK": 106,
-      "SPDF": 111,
-      "SPLS": 49,
-      "SPOG": 12,
+      "SPCI": 77,
+      "SPCK": 96,
+      "SPDF": 101,
+      "SPLS": 39,
+      "SPOG": 2,
       "SPPL": 9,
-      "SPTX": 121,
+      "SPTX": 111,
       "SQFT": 4,
-      "SQLT": 101,
-      "SQS": 92,
+      "SQLT": 91,
+      "SQS": 82,
       "SRL": 40,
-      "SSAC": 87,
-      "SSBI": 24,
-      "SSMG": 116,
-      "SSS": 58,
-      "STBQ": 35,
-      "STLR": 101,
-      "STLU": 101,
+      "SSAC": 78,
+      "SSBI": 25,
+      "SSCP": 121,
+      "SSMG": 106,
+      "SSS": 48,
+      "STBQ": 25,
+      "STLR": 91,
+      "STLU": 91,
       "STRR": 7,
-      "STSM": 12,
-      "STXL": 116,
-      "STXX": 116,
+      "STXL": 106,
+      "STXU": 121,
+      "STXX": 106,
+      "STYL": 116,
       "SUGP": 2,
-      "SUIS": 72,
-      "SUNB": 82,
+      "SUIS": 62,
+      "SUJA": 116,
+      "SUNB": 72,
       "SUPN": 1,
-      "SWMR": 92,
-      "SZZL": 26,
-      "TABD": 31,
-      "TACH": 62,
-      "TACN": 26,
-      "TACU": 26,
-      "TALV": 31,
+      "SWMR": 82,
+      "SZZL": 28,
+      "TABD": 21,
+      "TACN": 16,
+      "TACU": 16,
+      "TALV": 21,
       "TAOP": 1,
-      "TAOZ": 101,
+      "TAOZ": 91,
       "TAYD": 1,
-      "TDAC": 68,
-      "TDAX": 44,
-      "TDAY": 12,
-      "TDOG": 53,
-      "TDOT": 82,
-      "TEMD": 53,
-      "TEMR": 87,
-      "TERG": 12,
-      "TEST": 12,
-      "TEXX": 53,
-      "TFFI": 77,
-      "TFGZ": 101,
+      "TCAN": 116,
+      "TDAC": 63,
+      "TDAX": 34,
+      "TDAY": 2,
+      "TDOG": 43,
+      "TDOT": 72,
+      "TECY": 116,
+      "TEMD": 43,
+      "TEMR": 77,
+      "TERG": 2,
+      "TEST": 2,
+      "TEXX": 43,
+      "TFFI": 67,
+      "TFGZ": 91,
       "TGLB": 1,
-      "THMR": 106,
-      "THYM": 12,
-      "TII": 12,
+      "THCH": 10,
+      "THMR": 96,
+      "THYM": 2,
+      "THYP": 121,
+      "TII": 2,
       "TISI": 4,
-      "TKLF": 2,
-      "TKNQ": 35,
-      "TLA": 63,
-      "TLDR": 53,
+      "TKLF": 3,
+      "TKNQ": 25,
+      "TKNS": 121,
+      "TLA": 53,
       "TLF": 1,
-      "TLG": 92,
-      "TLNC": 59,
-      "TMCR": 106,
-      "TMLP": 35,
-      "TMNL": 12,
-      "TMNS": 12,
-      "TMSF": 12,
-      "TMVE": 12,
-      "TMYY": 111,
-      "TNUK": 31,
-      "TNXT": 58,
-      "TOAO": 116,
+      "TLG": 82,
+      "TLNC": 58,
+      "TMCR": 96,
+      "TMLP": 25,
+      "TMNL": 2,
+      "TMNS": 2,
+      "TMSF": 2,
+      "TMVE": 2,
+      "TMYY": 101,
+      "TNUK": 21,
+      "TNXT": 48,
+      "TOAO": 106,
       "TOMZ": 1,
-      "TOPW": 97,
-      "TOS": 58,
-      "TOXR": 26,
-      "TPAY": 69,
-      "TPRY": 77,
-      "TROT": 77,
-      "TRSG": 47,
-      "TRUC": 72,
-      "TRUF": 101,
-      "TRUH": 101,
-      "TSCM": 39,
-      "TSCV": 12,
-      "TSES": 39,
-      "TSIC": 39,
-      "TSNF": 39,
-      "TSOL": 12,
-      "TSRS": 39,
-      "TSSD": 39,
-      "TSUI": 77,
-      "TSYW": 7,
-      "TSYX": 44,
-      "TTOP": 7,
-      "TULP": 98,
-      "TVA": 1,
+      "TOPW": 87,
+      "TOS": 48,
+      "TOXR": 16,
+      "TPAY": 59,
+      "TPFC": 116,
+      "TPFG": 116,
+      "TPFI": 116,
+      "TPRY": 67,
+      "TROT": 67,
+      "TRSG": 48,
+      "TRUC": 62,
+      "TRUF": 91,
+      "TRUH": 91,
+      "TSCM": 29,
+      "TSCV": 2,
+      "TSES": 29,
+      "TSIC": 29,
+      "TSNF": 29,
+      "TSOL": 2,
+      "TSRS": 29,
+      "TSSD": 29,
+      "TSUI": 67,
+      "TSYX": 34,
+      "TULP": 88,
+      "TVA": 2,
       "TVGN": 1,
-      "TWAV": 26,
-      "TXBC": 7,
-      "TXNU": 97,
-      "TXXD": 12,
-      "TXXH": 121,
+      "TWAV": 16,
+      "TXNU": 87,
+      "TXXD": 2,
+      "TXXH": 111,
       "UBCP": 6,
       "UCL": 1,
-      "UCOP": 116,
-      "UFOD": 63,
-      "UFOX": 121,
+      "UCOP": 106,
+      "UFOD": 53,
+      "UFOX": 111,
       "UG": 1,
-      "UNHU": 97,
-      "UNHW": 21,
+      "UNHU": 87,
+      "UNHW": 11,
       "UONEK": 12,
-      "UPAL": 116,
-      "UPLT": 116,
-      "USAX": 49,
-      "USEW": 31,
-      "USFE": 58,
-      "USGG": 49,
-      "USLN": 82,
-      "USMD": 63,
-      "UTSI": 9,
-      "UUUG": 49,
-      "VAVX": 58,
-      "VBCA": 97,
-      "VBCB": 97,
-      "VBCC": 97,
-      "VBCD": 97,
-      "VBCE": 97,
-      "VBCF": 97,
-      "VBCG": 97,
-      "VBCH": 97,
-      "VBCI": 97,
-      "VBCJ": 97,
-      "VBIO": 121,
-      "VCOB": 12,
-      "VDG": 111,
-      "VDI": 21,
-      "VDIG": 12,
-      "VDV": 111,
-      "VEFA": 101,
-      "VEM": 63,
-      "VGNT": 101,
-      "VGRO": 35,
-      "VHUB": 58,
-      "VISN": 49,
-      "VIVO": 92,
-      "VMET": 82,
-      "VMSB": 21,
-      "VOXP": 97,
-      "VPX": 87,
+      "UPAL": 106,
+      "UPLT": 106,
+      "USAX": 39,
+      "USEW": 21,
+      "USFE": 48,
+      "USGG": 39,
+      "USLN": 72,
+      "USMD": 53,
+      "UTSI": 10,
+      "UUUG": 39,
+      "VAIE": 121,
+      "VAVX": 48,
+      "VBCA": 87,
+      "VBCB": 87,
+      "VBCC": 87,
+      "VBCD": 87,
+      "VBCE": 87,
+      "VBCF": 87,
+      "VBCG": 87,
+      "VBCH": 87,
+      "VBCI": 87,
+      "VBCJ": 87,
+      "VBIO": 111,
+      "VCOB": 2,
+      "VDG": 101,
+      "VDI": 11,
+      "VDIG": 2,
+      "VDV": 101,
+      "VEFA": 91,
+      "VEM": 53,
+      "VGNT": 91,
+      "VGRO": 25,
+      "VHUB": 48,
+      "VISN": 39,
+      "VIVO": 82,
+      "VMET": 72,
+      "VMSB": 11,
+      "VOXP": 87,
+      "VPX": 77,
       "VRM": 2,
-      "VSNT": 44,
-      "VSOL": 12,
-      "VTIX": 58,
-      "VUS": 21,
-      "VUSG": 12,
-      "VUSI": 12,
-      "VUSV": 12,
+      "VSNT": 34,
+      "VSOL": 2,
+      "VTIX": 48,
+      "VUS": 11,
+      "VUSG": 2,
+      "VUSI": 2,
+      "VUSV": 2,
       "VYLD": 1,
       "WAFU": 2,
-      "WAGN": 68,
-      "WAMA": 87,
-      "WCMG": 116,
-      "WDCX": 58,
-      "WENN": 36,
-      "WEPN": 82,
-      "WFCF": 22,
-      "WIMA": 87,
-      "WLDU": 87,
-      "WLTH": 25,
-      "WMSB": 2,
-      "WMTI": 2,
-      "WR": 123,
-      "WRTH": 121,
-      "WSBK": 4,
-      "WSDB": 101,
-      "WSGE": 26,
+      "WAGN": 58,
+      "WAMA": 77,
+      "WARP": 116,
+      "WATS": 116,
+      "WCMG": 106,
+      "WDAI": 116,
+      "WDCX": 48,
+      "WDIG": 116,
+      "WDRN": 121,
+      "WENN": 37,
+      "WEPN": 72,
+      "WFCF": 20,
+      "WIMA": 77,
+      "WLDU": 77,
+      "WLTH": 15,
+      "WNDR": 116,
+      "WR": 113,
+      "WRTH": 111,
+      "WSBK": 3,
+      "WSDB": 91,
+      "WSE": 121,
+      "WSGE": 16,
       "WTF": 9,
-      "WTLS": 53,
-      "XAGG": 7,
-      "XBCI": 63,
-      "XBFR": 77,
-      "XBOX": 92,
+      "WTLS": 43,
+      "XA": 116,
+      "XBCI": 53,
+      "XBFR": 67,
+      "XBOX": 82,
       "XBP": 3,
-      "XCHG": 31,
-      "XDEF": 72,
-      "XE": 116,
-      "XEML": 35,
-      "XEY": 121,
-      "XOEX": 31,
-      "XPEG": 49,
-      "XQQI": 63,
-      "XRN": 77,
-      "XRP": 12,
-      "XRPC": 7,
-      "XRPM": 12,
-      "XRPZ": 16,
-      "XSPI": 63,
-      "XXI": 26,
-      "XXV": 8,
-      "XXX": 58,
-      "XZO": 2,
-      "YBST": 31,
-      "YBTY": 31,
+      "XCHG": 21,
+      "XDEF": 62,
+      "XE": 106,
+      "XEML": 25,
+      "XEY": 111,
+      "XNDX": 116,
+      "XOEX": 21,
+      "XOVL": 116,
+      "XPEG": 39,
+      "XQQI": 53,
+      "XRN": 67,
+      "XRP": 2,
+      "XRPM": 2,
+      "XRPZ": 6,
+      "XSPI": 53,
+      "XXI": 16,
+      "XXX": 48,
+      "YBST": 21,
+      "YBTY": 21,
       "YHGJ": 21,
       "YI": 3,
       "YIBO": 10,
-      "YLDW": 26,
-      "YQ": 7,
-      "YSS": 58,
-      "YSWY": 116,
+      "YLDW": 16,
+      "YQ": 8,
+      "YSS": 48,
+      "YSWY": 106,
       "YSXT": 3,
-      "YYYM": 87,
-      "ZCBA": 44,
-      "ZCBB": 44,
-      "ZCBC": 44,
-      "ZCBE": 44,
-      "ZCBF": 44,
-      "ZCBG": 44,
-      "ZHOG": 39,
+      "YUNG": 116,
+      "YYYM": 77,
+      "ZCBA": 34,
+      "ZCBB": 34,
+      "ZCBC": 34,
+      "ZCBE": 34,
+      "ZCBF": 34,
+      "ZCBG": 34,
+      "ZHOG": 29,
       "ZJK": 1,
       "ZJYL": 1,
+      "ZKIN": 2,
       "ZOOZ": 2,
-      "ZSQR": 121
+      "ZSQR": 111
     },
     "quarantined": {
       "AACG": {
-        "startDate": "2026-10-15",
-        "endDate": "2026-10-16",
-        "return": 0.507582938369189
+        "startDate": "2026-11-09",
+        "endDate": "2026-11-10",
+        "return": 0.5213675212147271
       },
       "AAOI": {
         "startDate": "2026-02-26",
         "endDate": "2026-02-27",
-        "return": 0.5688210095179036
+        "return": 0.5688210095144248
       },
       "AARD": {
         "startDate": "2026-10-22",
         "endDate": "2026-10-23",
-        "return": -0.648101265796216
+        "return": -0.648101265835477
       },
       "ABOS": {
         "startDate": "2026-10-29",
         "endDate": "2026-10-30",
-        "return": -0.9082532750833701
+        "return": -0.9082532750921516
       },
       "ABTS": {
         "startDate": "2026-05-29",
         "endDate": "2026-06-01",
-        "return": 1.1579106586804695
+        "return": 1.1579106584986976
       },
       "ACRS": {
         "startDate": "2026-01-16",
         "endDate": "2026-01-20",
-        "return": 0.6908396946776527
+        "return": 0.6908396946329658
       },
       "ACXP": {
         "startDate": "2026-03-10",
         "endDate": "2026-03-11",
-        "return": 1.079310344827586
+        "return": 1.079310344950791
       },
       "ADCT": {
         "startDate": "2026-06-03",
         "endDate": "2026-06-04",
-        "return": -0.5714285714478664
+        "return": -0.5714285714100649
       },
       "ADGM": {
         "startDate": "2026-08-03",
         "endDate": "2026-08-04",
-        "return": 0.7391304347826086
+        "return": 0.7391304348718715
       },
       "ADVB": {
         "startDate": "2026-07-17",
         "endDate": "2026-07-20",
-        "return": 0.7693836976883981
+        "return": 0.7693836976848059
+      },
+      "ADXN": {
+        "startDate": "2026-11-10",
+        "endDate": "2026-11-12",
+        "return": 0.830449827137175
       },
       "AEHL": {
         "startDate": "2026-11-04",
         "endDate": "2026-11-05",
-        "return": 1.7814992042757507
+        "return": 1.7814992002936196
       },
       "AEMD": {
         "startDate": "2026-09-16",
         "endDate": "2026-09-17",
-        "return": 3.7412587443835887
+        "return": 3.741258742655387
       },
       "AFJK": {
         "startDate": "2025-12-05",
         "endDate": "2025-12-09",
-        "return": 10.062499998858907
+        "return": 10.06249999963979
       },
       "AGEN": {
         "startDate": "2026-07-10",
         "endDate": "2026-07-13",
-        "return": 0.8268656717115936
-      },
-      "AGIO": {
-        "startDate": "2025-11-18",
-        "endDate": "2025-11-19",
-        "return": -0.5089030556554031
+        "return": 0.8268656716425558
       },
       "AGL": {
         "startDate": "2026-05-06",
         "endDate": "2026-05-07",
-        "return": 1.178096947949121
+        "return": 1.1780969479857815
       },
       "AGPU": {
         "startDate": "2026-03-31",
@@ -1113,92 +1178,97 @@
       "AGQ": {
         "startDate": "2026-01-29",
         "endDate": "2026-01-30",
-        "return": -0.5990737263708418
+        "return": -0.5990737263645066
       },
       "AGRZ": {
         "startDate": "2026-03-11",
         "endDate": "2026-03-12",
-        "return": 1.5355450228930616
+        "return": 1.5355450238815953
       },
       "AHMA": {
         "startDate": "2025-11-28",
         "endDate": "2025-12-01",
-        "return": 1.9812889813447723
+        "return": 1.9812889812074772
       },
       "AIFF": {
         "startDate": "2026-03-03",
         "endDate": "2026-03-04",
-        "return": 1.2627737224430606
+        "return": 1.2627737226019926
       },
       "AIFU": {
         "startDate": "2026-08-14",
         "endDate": "2026-08-17",
-        "return": -0.5247933884091661
+        "return": -0.524793388385382
       },
       "AIIO": {
         "startDate": "2026-05-13",
         "endDate": "2026-05-14",
-        "return": 1.1609195401925563
+        "return": 1.1609195400993526
       },
       "AIM": {
         "startDate": "2026-05-29",
         "endDate": "2026-06-01",
-        "return": 1.203531142698158
+        "return": 1.203531142717018
       },
       "AIMD": {
-        "startDate": "2026-05-22",
-        "endDate": "2026-05-26",
-        "return": 1.065359476882605
+        "startDate": "2026-11-11",
+        "endDate": "2026-11-12",
+        "return": 1.1864686471539927
       },
       "AIOS": {
         "startDate": "2026-04-30",
         "endDate": "2026-05-01",
         "return": 1.3605150214658601
       },
+      "AIRI": {
+        "startDate": "2026-11-19",
+        "endDate": "2026-11-20",
+        "return": -0.8123348017966047
+      },
       "AIRS": {
         "startDate": "2026-11-05",
         "endDate": "2026-11-06",
-        "return": -0.6292361112285266
+        "return": -0.6292361111375175
       },
       "AIXI": {
         "startDate": "2026-04-02",
         "endDate": "2026-04-06",
-        "return": 5.149961742864969
+        "return": 5.149961743458883
       },
       "AKAN": {
         "startDate": "2026-04-21",
         "endDate": "2026-04-22",
-        "return": 2.1415384630711887
+        "return": 2.141538461689183
       },
       "AKTX": {
         "startDate": "2026-05-21",
         "endDate": "2026-05-22",
-        "return": 2.5544747079642938
+        "return": 2.554474708388886
       },
       "ALAR": {
         "startDate": "2026-07-02",
         "endDate": "2026-07-06",
-        "return": -0.5149606298992522
+        "return": -0.5149606299664884
       },
       "ALDX": {
         "startDate": "2026-03-16",
         "endDate": "2026-03-17",
-        "return": -0.7068557919519597
+        "return": -0.7068557919796221
       },
       "ALMS": {
         "startDate": "2026-01-05",
         "endDate": "2026-01-06",
-        "return": 0.9530685920817525
+        "return": 0.953068592059265
       },
       "ALTO": {
         "startDate": "2026-03-04",
         "endDate": "2026-03-05",
-        "return": 0.5461538461517454
+        "return": 0.5461538461493727
       },
       "AMBR": {
         "startDate": "2025-11-25",
         "endDate": "2025-11-26",
-        "return": 0.5632911393085722
+        "return": 0.5632911392557682
       },
       "AMCI": {
         "startDate": "2025-12-15",
@@ -1208,57 +1278,57 @@
       "AMIX": {
         "startDate": "2026-08-03",
         "endDate": "2026-08-04",
-        "return": 4.342465754808013
+        "return": 4.3424657528663655
       },
       "AMLX": {
         "startDate": "2026-08-17",
         "endDate": "2026-08-18",
-        "return": 0.6383574428234158
+        "return": 0.6383574428970389
       },
       "AMOD": {
         "startDate": "2026-10-01",
         "endDate": "2026-10-02",
-        "return": 1.9829059793543724
+        "return": 1.9829059863392797
       },
       "AMST": {
         "startDate": "2026-05-18",
         "endDate": "2026-05-19",
-        "return": 1.2007378199043792
+        "return": 1.2007378197649303
       },
       "AMTD": {
         "startDate": "2026-10-13",
         "endDate": "2026-10-14",
-        "return": 0.5143603134502108
+        "return": 0.514360313414034
       },
       "ANGH": {
         "startDate": "2025-12-30",
         "endDate": "2025-12-31",
-        "return": 0.6249999999547431
+        "return": 0.625
       },
       "ANL": {
         "startDate": "2026-01-28",
         "endDate": "2026-01-29",
-        "return": 0.8818443804168459
+        "return": 0.881844380369017
       },
       "ANNA": {
         "startDate": "2026-03-19",
         "endDate": "2026-03-20",
-        "return": 0.8654353561741877
+        "return": 0.8654353562524459
       },
       "ANPA": {
         "startDate": "2026-01-08",
         "endDate": "2026-01-09",
-        "return": 2.5888429752864246
+        "return": 2.5888429751969197
       },
       "ANTX": {
         "startDate": "2026-03-06",
         "endDate": "2026-03-09",
-        "return": 0.8421052631889197
+        "return": 0.8421052631459283
       },
       "APLX": {
         "startDate": "2026-02-05",
         "endDate": "2026-02-06",
-        "return": 0.5009918844907177
+        "return": 0.50099188453655
       },
       "APLZ": {
         "startDate": "2026-02-05",
@@ -1268,102 +1338,112 @@
       "APPX": {
         "startDate": "2026-11-04",
         "endDate": "2026-11-05",
-        "return": 0.6241610730233886
+        "return": 0.6241610741365557
+      },
+      "APRE": {
+        "startDate": "2026-11-19",
+        "endDate": "2026-11-20",
+        "return": -0.5355911579585326
       },
       "APUS": {
         "startDate": "2026-09-23",
         "endDate": "2026-09-24",
-        "return": 1.1484716027288955
+        "return": 1.1484716082149462
       },
       "ARAI": {
         "startDate": "2026-04-13",
         "endDate": "2026-04-14",
-        "return": 0.8560179978122191
+        "return": 0.8560179979493396
       },
       "ARBK": {
         "startDate": "2025-12-11",
         "endDate": "2025-12-12",
-        "return": -0.7760172144302424
-      },
-      "ARI": {
-        "startDate": "2026-10-29",
-        "endDate": "2026-10-30",
-        "return": -0.6387596899657579
+        "return": -0.7760172143564807
       },
       "ARTL": {
         "startDate": "2026-03-26",
         "endDate": "2026-03-27",
-        "return": 2.304075234966279
+        "return": 2.3040752349962905
       },
       "ARTV": {
         "startDate": "2025-12-12",
         "endDate": "2025-12-15",
-        "return": 0.9090909090150967
+        "return": 0.9090909091607713
       },
       "ASBP": {
         "startDate": "2026-04-14",
         "endDate": "2026-04-15",
-        "return": -0.5421008399574507
+        "return": -0.5421008403216736
       },
       "ASPC": {
         "startDate": "2025-12-24",
         "endDate": "2025-12-26",
-        "return": 0.789120715356503
+        "return": 0.7891207152412796
       },
       "ASTC": {
         "startDate": "2026-05-26",
         "endDate": "2026-05-27",
-        "return": 4.591093117256713
+        "return": 4.591093117349427
       },
       "ASTI": {
         "startDate": "2026-04-14",
         "endDate": "2026-04-15",
-        "return": 0.5979899497649983
+        "return": 0.5979899497754653
       },
       "ATER": {
         "startDate": "2026-04-27",
         "endDate": "2026-04-28",
-        "return": 0.6907844631799622
+        "return": 0.6907844630566631
       },
       "ATGL": {
-        "startDate": "2025-11-14",
-        "endDate": "2025-11-17",
-        "return": 1.3984461708589149
+        "startDate": "2026-10-19",
+        "endDate": "2026-10-20",
+        "return": 0.5264317179944302
       },
       "ATOM": {
         "startDate": "2026-02-12",
         "endDate": "2026-02-13",
-        "return": 0.6401673641423014
+        "return": 0.6401673640257943
       },
       "ATPC": {
         "startDate": "2025-12-10",
         "endDate": "2025-12-11",
-        "return": 1.6455882349106403
+        "return": 1.6455882381526603
       },
       "ATRA": {
         "startDate": "2026-05-06",
         "endDate": "2026-05-07",
-        "return": 0.928155339537984
+        "return": 0.9281553398711213
       },
       "AUID": {
         "startDate": "2026-01-14",
         "endDate": "2026-01-15",
-        "return": 0.7229219142656396
+        "return": 0.722921914432328
       },
       "AUUD": {
         "startDate": "2026-04-23",
         "endDate": "2026-04-24",
-        "return": -0.6383399209609589
+        "return": -0.6383399209830884
+      },
+      "AVAZ": {
+        "startDate": "2026-09-18",
+        "endDate": "2026-09-21",
+        "return": 0.7070470399125637
       },
       "AXG": {
         "startDate": "2026-09-24",
         "endDate": "2026-09-25",
-        "return": -0.8461538461940828
+        "return": -0.8461538460698225
       },
       "AXIL": {
         "startDate": "2025-12-10",
         "endDate": "2025-12-11",
-        "return": 0.593625498001292
+        "return": 0.5936254979374731
+      },
+      "AXTU": {
+        "startDate": "2026-07-30",
+        "endDate": "2026-07-31",
+        "return": 0.5688622753331292
       },
       "AXTX": {
         "startDate": "2026-07-30",
@@ -1373,62 +1453,62 @@
       "AZI": {
         "startDate": "2026-03-06",
         "endDate": "2026-03-09",
-        "return": 1.4639878692237493
+        "return": 1.4639878696961937
       },
       "AZN": {
         "startDate": "2026-01-30",
         "endDate": "2026-02-02",
-        "return": 1.0309367251337083
+        "return": 1.0309367251833836
       },
       "AZTR": {
         "startDate": "2026-10-13",
         "endDate": "2026-10-26",
-        "return": 1.1398601398900445
+        "return": 1.1398601404061321
       },
       "BAND": {
         "startDate": "2026-04-29",
         "endDate": "2026-04-30",
-        "return": 0.5210743801490969
+        "return": 0.5210743801789237
       },
       "BANL": {
         "startDate": "2026-08-13",
         "endDate": "2026-08-14",
-        "return": 0.5592011412307893
+        "return": 0.5592011412195288
       },
       "BATL": {
         "startDate": "2026-01-23",
         "endDate": "2026-01-26",
-        "return": 2.117187500097961
+        "return": 2.1171874998831055
       },
       "BBGI": {
         "startDate": "2025-12-09",
         "endDate": "2025-12-10",
-        "return": 3.120987654277817
+        "return": 3.120987654389893
       },
       "BCTX": {
         "startDate": "2026-01-13",
         "endDate": "2026-01-14",
-        "return": -0.5549450549638499
+        "return": -0.5549450549627157
       },
       "BDMD": {
         "startDate": "2026-02-13",
         "endDate": "2026-02-17",
-        "return": 0.6363636363253837
+        "return": 0.6363636364884298
       },
       "BDRX": {
         "startDate": "2026-09-10",
         "endDate": "2026-09-11",
-        "return": 0.9693985800913913
+        "return": 0.9693985766082964
       },
       "BDSX": {
         "startDate": "2026-11-05",
         "endDate": "2026-11-06",
-        "return": -0.5700604838710865
+        "return": -0.5700604838613754
       },
       "BEAT": {
         "startDate": "2025-12-09",
         "endDate": "2025-12-10",
-        "return": 0.9242706395273417
+        "return": 0.924270639372045
       },
       "BEG": {
         "startDate": "2026-04-28",
@@ -1438,12 +1518,12 @@
       "BENF": {
         "startDate": "2026-09-22",
         "endDate": "2026-09-23",
-        "return": 4.38733048635747
+        "return": 4.387330484088823
       },
       "BEX": {
         "startDate": "2026-04-28",
         "endDate": "2026-04-29",
-        "return": 0.5468965517192417
+        "return": 0.5468965517146629
       },
       "BEZ": {
         "startDate": "2026-04-28",
@@ -1453,97 +1533,97 @@
       "BFLY": {
         "startDate": "2026-06-17",
         "endDate": "2026-06-18",
-        "return": 0.5586690017551781
+        "return": 0.5586690017403553
       },
       "BFRG": {
         "startDate": "2026-03-27",
         "endDate": "2026-03-30",
-        "return": 1.0657092270042936
+        "return": 1.0657092269167272
       },
       "BGL": {
         "startDate": "2026-01-21",
         "endDate": "2026-01-22",
-        "return": 1.0382775118139098
+        "return": 1.0382775120995125
       },
       "BIAF": {
         "startDate": "2026-03-12",
         "endDate": "2026-03-13",
-        "return": 0.9813084113313388
+        "return": 0.9813084113728536
       },
       "BIOA": {
         "startDate": "2026-07-30",
         "endDate": "2026-07-31",
-        "return": -0.6362173038077079
+        "return": -0.6362173038265683
       },
       "BIRD": {
         "startDate": "2026-04-14",
         "endDate": "2026-04-15",
-        "return": 5.8232931737598275
+        "return": 5.823293172527575
       },
       "BIYA": {
         "startDate": "2026-07-24",
         "endDate": "2026-07-27",
-        "return": 1.1606217551427824
+        "return": 1.160621764058297
       },
       "BJDX": {
         "startDate": "2026-06-01",
         "endDate": "2026-06-02",
-        "return": 0.9999999997069127
+        "return": 0.9999999997677418
       },
       "BKYI": {
         "startDate": "2026-09-28",
         "endDate": "2026-09-29",
-        "return": 0.8571428570349151
+        "return": 0.8571428567517005
       },
       "BLZE": {
         "startDate": "2026-05-04",
         "endDate": "2026-05-05",
-        "return": 0.635775862036529
+        "return": 0.635775862023714
       },
       "BMBL": {
         "startDate": "2026-10-12",
         "endDate": "2026-10-13",
-        "return": 0.5657894736827425
+        "return": 0.5657894737669737
       },
       "BMGL": {
-        "startDate": "2026-09-10",
-        "endDate": "2026-09-14",
-        "return": 0.5589519650961883
+        "startDate": "2026-11-10",
+        "endDate": "2026-11-11",
+        "return": -0.6455958550665156
       },
       "BNAI": {
         "startDate": "2026-01-23",
         "endDate": "2026-01-26",
-        "return": 2.766990291269151
+        "return": 2.7669902912676254
       },
       "BNC": {
         "startDate": "2026-09-04",
         "endDate": "2026-09-08",
-        "return": 0.5042979942652401
+        "return": 0.504297994089083
       },
       "BNY": {
         "startDate": "2026-02-06",
         "endDate": "2026-05-21",
-        "return": 12.625490195975035
+        "return": 12.62549019587513
       },
       "BOIL": {
         "startDate": "2026-01-30",
         "endDate": "2026-02-02",
-        "return": -0.5052864519237841
+        "return": -0.5052864519526028
       },
       "BOLD": {
         "startDate": "2026-06-22",
         "endDate": "2026-06-23",
-        "return": 0.8571428571685715
+        "return": 0.8571428570522448
       },
       "BOXL": {
         "startDate": "2026-08-11",
         "endDate": "2026-08-12",
-        "return": 1.68600682428586
+        "return": 1.6860068254631577
       },
       "BQ": {
         "startDate": "2026-08-11",
         "endDate": "2026-08-12",
-        "return": 0.5241635687060433
+        "return": 0.5241635689884054
       },
       "BRAI": {
         "startDate": "2026-02-24",
@@ -1553,27 +1633,27 @@
       "BRLS": {
         "startDate": "2026-02-06",
         "endDate": "2026-02-09",
-        "return": 1.3430321590272931
+        "return": 1.343032159274244
       },
       "BRTX": {
         "startDate": "2026-05-26",
         "endDate": "2026-05-27",
-        "return": 0.7329863893087247
+        "return": 0.7329863894581639
       },
       "BRZE": {
         "startDate": "2026-10-19",
         "endDate": "2026-10-20",
-        "return": 0.5169773635056838
+        "return": 0.5169773635251866
       },
       "BTCT": {
         "startDate": "2026-08-18",
         "endDate": "2026-08-19",
-        "return": 0.799741879974188
+        "return": 0.7997418802882035
       },
       "BTTC": {
         "startDate": "2026-09-18",
         "endDate": "2026-09-21",
-        "return": 1.177534246495335
+        "return": 1.177534245749852
       },
       "BVC": {
         "startDate": "2026-01-02",
@@ -1583,32 +1663,32 @@
       "BWEN": {
         "startDate": "2026-05-11",
         "endDate": "2026-05-12",
-        "return": 1.1724137930824527
+        "return": 1.172413793021148
       },
       "BYAH": {
         "startDate": "2026-06-05",
         "endDate": "2026-06-08",
-        "return": 1.5000000006985847
+        "return": 1.4999999993832547
       },
       "BZFD": {
         "startDate": "2026-05-11",
         "endDate": "2026-05-12",
-        "return": 0.9043704618979396
+        "return": 0.9043704617789923
       },
       "CALC": {
         "startDate": "2026-01-27",
         "endDate": "2026-01-28",
-        "return": -0.7558593750186767
+        "return": -0.7558593749775787
       },
       "CANF": {
         "startDate": "2026-06-30",
         "endDate": "2026-07-01",
-        "return": 0.5589225587475004
+        "return": 0.5589225590126452
       },
       "CAPR": {
         "startDate": "2025-12-02",
         "endDate": "2025-12-03",
-        "return": 3.710691823872046
+        "return": 3.710691823772769
       },
       "CAST": {
         "startDate": "2026-08-17",
@@ -1618,92 +1698,97 @@
       "CATX": {
         "startDate": "2026-01-28",
         "endDate": "2026-01-29",
-        "return": 0.6640624999319458
+        "return": 0.664062500045288
       },
       "CCHH": {
         "startDate": "2026-02-06",
         "endDate": "2026-02-09",
-        "return": 1.3519163764067064
+        "return": 1.3519163774027545
       },
       "CCTG": {
         "startDate": "2026-06-08",
         "endDate": "2026-06-09",
-        "return": 2.714524207020505
+        "return": 2.7145242066460047
       },
       "CCUP": {
         "startDate": "2026-02-24",
         "endDate": "2026-02-25",
-        "return": 0.7118644069666547
+        "return": 0.7118644068208058
       },
       "CDIO": {
         "startDate": "2026-02-17",
         "endDate": "2026-02-18",
-        "return": 0.7899159666098439
+        "return": 0.7899159662149284
       },
       "CDLR": {
         "startDate": "2026-11-04",
         "endDate": "2026-11-05",
-        "return": -0.7136222910551937
+        "return": -0.7136222909975983
+      },
+      "CDNL": {
+        "startDate": "2026-11-11",
+        "endDate": "2026-11-12",
+        "return": -0.6237491662239368
       },
       "CDT": {
         "startDate": "2026-11-05",
         "endDate": "2026-11-06",
-        "return": 0.5484879325385286
+        "return": 0.5484780849132964
       },
       "CELU": {
         "startDate": "2026-08-26",
         "endDate": "2026-08-27",
-        "return": 1.3852794182807155
+        "return": 1.3852794182303105
       },
       "CELZ": {
         "startDate": "2026-06-29",
         "endDate": "2026-06-30",
-        "return": 0.7896815600164959
+        "return": 0.7896815598475195
       },
       "CENN": {
         "startDate": "2026-11-02",
         "endDate": "2026-11-03",
-        "return": -0.8500251891709812
+        "return": -0.8500251889359143
       },
       "CETX": {
         "startDate": "2025-12-05",
         "endDate": "2025-12-08",
-        "return": 1.2964169381465331
+        "return": 1.2964169380983948
       },
       "CETY": {
         "startDate": "2025-11-24",
         "endDate": "2025-11-25",
-        "return": 1.1682242990147609
+        "return": 1.1682242990891254
       },
       "CGC": {
         "startDate": "2025-12-11",
         "endDate": "2025-12-12",
-        "return": 0.5398230088307778
+        "return": 0.5398230088084268
       },
       "CGTL": {
         "startDate": "2026-05-27",
         "endDate": "2026-05-28",
-        "return": 1.5149334293215548
+        "return": 1.5149334291038592
       },
       "CHAI": {
         "startDate": "2026-06-08",
         "endDate": "2026-06-09",
-        "return": 1.2682926831737058
+        "return": 1.2682926829999999
       },
       "CHOW": {
         "startDate": "2026-06-09",
         "endDate": "2026-06-10",
-        "return": 1.0924441902222322
+        "return": 1.0924441875357935
       },
       "CHPT": {
         "startDate": "2026-09-02",
         "endDate": "2026-09-03",
-        "return": 0.7495183044614326
+        "return": 0.7495183045851825
       },
       "CHSN": {
         "startDate": "2026-11-02",
         "endDate": "2026-11-03",
-        "return": 2.4124179240480683
+        "return": 2.41241800976954
       },
       "CIFG": {
         "startDate": "2026-07-29",
@@ -1718,167 +1803,162 @@
       "CIGL": {
         "startDate": "2026-04-10",
         "endDate": "2026-07-27",
-        "return": -0.7693467337383778
+        "return": -0.7693467336434525
       },
       "CIIT": {
         "startDate": "2026-06-22",
         "endDate": "2026-06-23",
-        "return": 0.8118367338210353
+        "return": 0.8118367343922772
       },
       "CISS": {
         "startDate": "2025-12-10",
         "endDate": "2025-12-11",
-        "return": -0.807017543849569
+        "return": -0.8070175438717144
       },
       "CJMB": {
         "startDate": "2026-01-14",
         "endDate": "2026-01-15",
-        "return": 2.7499999996437503
+        "return": 2.7499999994828124
+      },
+      "CKX": {
+        "startDate": "2026-11-06",
+        "endDate": "2026-11-09",
+        "return": 0.5814850530301154
       },
       "CLBK": {
         "startDate": "2026-07-20",
         "endDate": "2026-07-21",
-        "return": -0.5477551020516982
+        "return": -0.5477551020443672
       },
       "CLDI": {
         "startDate": "2026-03-05",
         "endDate": "2026-03-06",
-        "return": -0.5313758607869936
-      },
-      "CLGN": {
-        "startDate": "2026-02-04",
-        "endDate": "2026-02-05",
-        "return": -0.5341614907530341
+        "return": -0.5313758607243055
       },
       "CLIK": {
         "startDate": "2026-04-08",
         "endDate": "2026-04-09",
-        "return": 0.6428571427061223
+        "return": 0.6428571430240475
       },
       "CLRO": {
         "startDate": "2026-08-05",
         "endDate": "2026-08-06",
-        "return": 1.6630434780789498
+        "return": 1.6630434783661507
       },
       "CLWT": {
         "startDate": "2026-10-09",
         "endDate": "2026-10-12",
-        "return": 0.5808823528845968
+        "return": 0.5808823529741776
       },
       "CMCT": {
-        "startDate": "2025-11-11",
-        "endDate": "2025-11-12",
-        "return": 0.882235528886774
+        "startDate": "2026-04-10",
+        "endDate": "2026-04-13",
+        "return": 0.8621801257469366
       },
       "CMND": {
         "startDate": "2026-04-17",
         "endDate": "2026-04-20",
-        "return": 0.5842134540181272
+        "return": 0.5842134531094014
       },
       "CMPX": {
         "startDate": "2026-04-24",
         "endDate": "2026-04-27",
-        "return": -0.6441351888667992
+        "return": -0.6441351889266074
       },
       "CMTG": {
         "startDate": "2026-11-03",
         "endDate": "2026-11-04",
-        "return": 0.6666666668756756
+        "return": 0.6666666669108108
       },
       "CNBS": {
         "startDate": "2025-12-11",
         "endDate": "2025-12-12",
-        "return": 0.545673269001604
+        "return": 0.545673269039938
       },
       "CNCK": {
         "startDate": "2025-11-28",
         "endDate": "2025-12-01",
-        "return": 1.4320987655781892
+        "return": 1.4320987654953896
       },
       "CNEY": {
         "startDate": "2026-05-18",
         "endDate": "2026-05-19",
-        "return": 1.1976521976395946
+        "return": 1.197652197740541
       },
       "CNSP": {
         "startDate": "2026-05-01",
         "endDate": "2026-05-04",
-        "return": 2.392324002145993
+        "return": 2.392324001564806
       },
       "CNTX": {
         "startDate": "2026-06-12",
         "endDate": "2026-06-15",
-        "return": -0.5114388489327479
+        "return": -0.5114388489037288
       },
       "COCH": {
         "startDate": "2026-02-10",
         "endDate": "2026-02-11",
-        "return": 0.6919723007912428
+        "return": 0.6919723005111502
       },
       "CODX": {
         "startDate": "2026-05-22",
         "endDate": "2026-05-26",
-        "return": 0.7968441814273697
-      },
-      "COGT": {
-        "startDate": "2025-11-07",
-        "endDate": "2025-11-10",
-        "return": 1.1902834007461807
+        "return": 0.7968441813944915
       },
       "CORT": {
         "startDate": "2025-12-30",
         "endDate": "2025-12-31",
-        "return": -0.5042381935827893
+        "return": -0.5042381935670386
       },
       "CPAC": {
         "startDate": "2025-12-15",
         "endDate": "2025-12-16",
-        "return": 0.522174535024374
+        "return": 0.52217453513007
       },
       "CPHI": {
         "startDate": "2026-07-20",
         "endDate": "2026-07-21",
-        "return": 7.901098900505451
+        "return": 7.901098901594347
       },
       "CPOP": {
         "startDate": "2026-06-09",
         "endDate": "2026-06-10",
-        "return": 3.2222222220638885
+        "return": 3.222222222095648
       },
       "CPSH": {
         "startDate": "2026-05-22",
         "endDate": "2026-05-26",
-        "return": 0.8533333332947022
+        "return": 0.8533333333388267
       },
       "CRCA": {
         "startDate": "2026-02-24",
         "endDate": "2026-02-25",
-        "return": 0.7023255811006957
+        "return": 0.7023255814333158
       },
       "CRCD": {
         "startDate": "2026-02-24",
         "endDate": "2026-02-25",
-        "return": -0.7110397062530343
+        "return": -0.7110397061633852
       },
       "CRCG": {
         "startDate": "2026-02-24",
         "endDate": "2026-02-25",
-        "return": 0.7194244604194142
+        "return": 0.719424460371316
       },
       "CRE": {
         "startDate": "2026-08-25",
         "endDate": "2026-08-26",
-        "return": 1.6498054474806039
+        "return": 1.649805447305849
       },
       "CRIS": {
         "startDate": "2026-06-25",
         "endDate": "2026-06-26",
-        "return": 0.5597667639642212
+        "return": 0.5597667633679846
       },
       "CRMT": {
         "startDate": "2026-06-09",
         "endDate": "2026-06-10",
-        "return": -0.5502846298628032
+        "return": -0.5502846300293358
       },
       "CRMX": {
         "startDate": "2026-09-18",
@@ -1888,67 +1968,72 @@
       "CRVO": {
         "startDate": "2026-06-15",
         "endDate": "2026-06-16",
-        "return": 0.8225806450143145
+        "return": 0.8225806454718585
       },
       "CRVS": {
         "startDate": "2026-01-16",
         "endDate": "2026-01-20",
-        "return": 1.6596273292037695
+        "return": 1.6596273293463248
       },
       "CTNT": {
         "startDate": "2026-04-14",
         "endDate": "2026-04-15",
-        "return": -0.8983928571549655
+        "return": -0.8983928571482047
       },
       "CTVA": {
         "startDate": "2026-09-30",
         "endDate": "2026-10-01",
-        "return": -0.8381197682018782
+        "return": -0.8381197682082122
       },
       "CUE": {
         "startDate": "2026-04-30",
         "endDate": "2026-05-01",
-        "return": 1.0637720489245703
+        "return": 1.0637720488287545
       },
       "CUPR": {
         "startDate": "2026-06-12",
         "endDate": "2026-06-15",
-        "return": 1.1183879094329972
+        "return": 1.118387909241782
       },
       "CVRX": {
         "startDate": "2026-08-06",
         "endDate": "2026-08-07",
-        "return": -0.5976430975852762
+        "return": -0.5976430976296296
       },
       "CWD": {
         "startDate": "2026-07-01",
         "endDate": "2026-07-02",
-        "return": 0.9060901904864305
+        "return": 0.9060901903843253
       },
       "CXAI": {
         "startDate": "2026-06-03",
         "endDate": "2026-06-04",
-        "return": 0.603643215782715
+        "return": 0.6036432158322265
+      },
+      "CYAB": {
+        "startDate": "2026-11-13",
+        "endDate": "2026-11-16",
+        "return": 0.5370786520293649
       },
       "CYCU": {
         "startDate": "2026-07-29",
         "endDate": "2026-07-30",
-        "return": 4.958549224240081
+        "return": 4.958549227676499
       },
       "DAIC": {
         "startDate": "2026-08-21",
         "endDate": "2026-08-24",
-        "return": 3.0610328790652757
+        "return": 3.061032873246049
       },
       "DARE": {
         "startDate": "2026-04-15",
         "endDate": "2026-04-16",
-        "return": 0.5195530726522488
+        "return": 0.5195530725911048
       },
       "DBGI": {
         "startDate": "2026-09-09",
         "endDate": "2026-09-10",
-        "return": 0.8106666751752534
+        "return": 0.8106666684970665
       },
       "DCOY": {
         "startDate": "2026-06-26",
@@ -1968,167 +2053,167 @@
       "DFSC": {
         "startDate": "2026-08-12",
         "endDate": "2026-08-13",
-        "return": 0.8629032260748895
+        "return": 0.8629032257069458
       },
       "DGNX": {
         "startDate": "2026-06-26",
         "endDate": "2026-06-29",
-        "return": 0.5851449410304426
+        "return": 0.585144936772573
       },
       "DJTU": {
         "startDate": "2025-12-17",
         "endDate": "2025-12-18",
-        "return": 0.8362989324273375
+        "return": 0.8362989323590759
       },
       "DKI": {
         "startDate": "2026-01-30",
         "endDate": "2026-02-02",
-        "return": 1.8528528529904489
+        "return": 1.85285285297874
       },
       "DLLL": {
         "startDate": "2026-05-28",
         "endDate": "2026-05-29",
-        "return": 0.6440873506162657
+        "return": 0.6440873506574769
       },
       "DLXY": {
         "startDate": "2026-09-15",
         "endDate": "2026-09-16",
-        "return": 4.51807228864886
+        "return": 4.518072289156627
       },
       "DOGZ": {
         "startDate": "2026-01-23",
         "endDate": "2026-01-26",
-        "return": -0.7621145374272569
+        "return": -0.7621145374798479
       },
       "DRMA": {
         "startDate": "2026-02-18",
         "endDate": "2026-02-19",
-        "return": 0.5078124998649596
+        "return": 0.5078125
       },
       "DRUG": {
         "startDate": "2026-10-30",
         "endDate": "2026-11-02",
-        "return": -0.5234630774650497
+        "return": -0.5234630774628446
       },
       "DSS": {
         "startDate": "2026-09-02",
         "endDate": "2026-09-03",
-        "return": 0.5398550723946718
+        "return": 0.539855072531316
       },
       "DSY": {
         "startDate": "2026-06-09",
         "endDate": "2026-06-10",
-        "return": 2.9130434774425376
+        "return": 2.9130434771638565
       },
       "DTSS": {
         "startDate": "2026-09-16",
         "endDate": "2026-09-17",
-        "return": 1.0635994590749118
+        "return": 1.0635994587280106
       },
       "DUOG": {
         "startDate": "2026-11-03",
         "endDate": "2026-11-04",
         "return": 0.5424593793533801
       },
-      "DVLT": {
-        "startDate": "2025-12-31",
-        "endDate": "2026-01-02",
-        "return": 0.5488422021241715
-      },
       "DXF": {
         "startDate": "2026-06-30",
         "endDate": "2026-07-01",
-        "return": 1.4055752942954105
+        "return": 1.4055752937961192
       },
       "DXST": {
         "startDate": "2026-06-01",
         "endDate": "2026-06-02",
-        "return": 2.0937500018912303
+        "return": 2.093749996411133
       },
       "EDHL": {
         "startDate": "2026-06-10",
         "endDate": "2026-06-11",
-        "return": 0.7085714287754707
+        "return": 0.708571428918358
       },
       "EDSA": {
         "startDate": "2026-03-02",
         "endDate": "2026-03-03",
-        "return": 0.9078947368165975
+        "return": 0.9078947369429422
       },
       "EEIQ": {
         "startDate": "2026-03-25",
         "endDate": "2026-03-26",
-        "return": 2.0914618509159677
+        "return": 2.0914618514967325
       },
       "EFOI": {
         "startDate": "2026-04-16",
         "endDate": "2026-04-17",
-        "return": 2.1052631578947367
+        "return": 2.1052631579404686
+      },
+      "EGG": {
+        "startDate": "2026-07-27",
+        "endDate": "2026-07-28",
+        "return": 0.8585365853658538
       },
       "EHGO": {
         "startDate": "2026-06-18",
         "endDate": "2026-06-22",
-        "return": 1.2555555555001532
+        "return": 1.2555555554150617
       },
       "EJH": {
         "startDate": "2026-03-06",
         "endDate": "2026-03-09",
-        "return": -0.7227317935897564
+        "return": -0.7227317935115629
       },
       "ELAB": {
         "startDate": "2026-03-31",
         "endDate": "2026-04-01",
-        "return": 1.3372287146583468
+        "return": 1.3372287125013496
       },
       "ELPW": {
         "startDate": "2026-01-29",
         "endDate": "2026-01-30",
-        "return": 31.411067190914693
+        "return": 31.411067190932776
       },
       "ELTX": {
         "startDate": "2026-06-12",
         "endDate": "2026-06-15",
-        "return": -0.7252525252619029
+        "return": -0.7252525252345903
       },
       "ELVN": {
         "startDate": "2026-01-07",
         "endDate": "2026-01-08",
-        "return": 0.502908855798494
+        "return": 0.5029088557767092
       },
       "EMBC": {
         "startDate": "2026-05-04",
         "endDate": "2026-05-05",
-        "return": -0.5783783783890941
+        "return": -0.5783783784392775
       },
       "ENGN": {
         "startDate": "2026-05-06",
         "endDate": "2026-05-07",
-        "return": -0.8056497175272677
+        "return": -0.8056497175173264
       },
       "ENGS": {
-        "startDate": "2025-11-06",
-        "endDate": "2025-11-07",
-        "return": -0.5454545454999999
+        "startDate": "2026-11-10",
+        "endDate": "2026-11-11",
+        "return": -0.8615120967769044
       },
       "ENSC": {
         "startDate": "2026-02-26",
         "endDate": "2026-02-27",
-        "return": 0.57772151913726
+        "return": 0.577721518861658
       },
       "ENTX": {
         "startDate": "2026-07-24",
         "endDate": "2026-07-27",
-        "return": 0.912195122105147
+        "return": 0.9121951220261177
       },
       "ENVB": {
         "startDate": "2026-04-17",
         "endDate": "2026-04-20",
-        "return": 1.0054945056969085
+        "return": 1.005494505464482
       },
       "EONR": {
         "startDate": "2026-03-11",
         "endDate": "2026-03-12",
-        "return": 0.5168539325887518
+        "return": 0.5168539325831081
       },
       "EOSU": {
         "startDate": "2026-02-25",
@@ -2136,89 +2221,84 @@
         "return": -0.7908704883983958
       },
       "EPSM": {
-        "startDate": "2025-11-17",
-        "endDate": "2025-11-18",
-        "return": 0.915492957718508
+        "startDate": "2026-06-08",
+        "endDate": "2026-06-09",
+        "return": 0.7226890756922817
       },
       "ERNA": {
         "startDate": "2026-05-11",
         "endDate": "2026-05-12",
-        "return": 0.6657420245378205
+        "return": 0.6657420249653259
       },
       "ESLA": {
         "startDate": "2026-10-14",
         "endDate": "2026-10-15",
-        "return": 0.683548286109716
+        "return": 0.6835482857859929
       },
       "EUDA": {
         "startDate": "2026-04-22",
         "endDate": "2026-04-23",
-        "return": 0.8973509929999999
+        "return": 0.8973509933992041
       },
       "EVC": {
         "startDate": "2026-05-05",
         "endDate": "2026-05-06",
-        "return": 0.9321608040921388
+        "return": 0.9321608039820477
       },
       "EVER": {
         "startDate": "2026-05-04",
         "endDate": "2026-05-05",
-        "return": 0.6303901436998858
+        "return": 0.6303901436602746
       },
       "EVMN": {
         "startDate": "2026-02-09",
         "endDate": "2026-02-10",
-        "return": 0.7086521483430233
+        "return": 0.7086521483883317
       },
       "EYPT": {
         "startDate": "2026-10-16",
         "endDate": "2026-10-19",
-        "return": -0.8528428095145111
+        "return": -0.8528428094087941
       },
       "EZGO": {
         "startDate": "2026-05-05",
         "endDate": "2026-05-06",
-        "return": -0.9157894736842105
-      },
-      "EZRA": {
-        "startDate": "2026-02-06",
-        "endDate": "2026-02-09",
-        "return": 0.5555555554207132
+        "return": -0.9157894737
       },
       "FAMI": {
         "startDate": "2026-06-26",
         "endDate": "2026-06-29",
-        "return": -0.7745901638961435
+        "return": -0.7745901639413296
       },
       "FATN": {
         "startDate": "2026-05-27",
         "endDate": "2026-05-28",
-        "return": 0.5892116182555569
+        "return": 0.5892116182555465
       },
       "FCHL": {
         "startDate": "2026-03-25",
         "endDate": "2026-03-26",
-        "return": 1.0760233916009696
+        "return": 1.0760233919501077
       },
       "FCUV": {
         "startDate": "2026-07-30",
         "endDate": "2026-07-31",
-        "return": 5.170212779076958
+        "return": 5.170212751659575
       },
       "FFAI": {
         "startDate": "2026-04-20",
         "endDate": "2026-04-21",
-        "return": 0.855249389876819
+        "return": 0.8552493897890687
       },
       "FGI": {
         "startDate": "2026-08-12",
         "endDate": "2026-08-13",
-        "return": 1.4778012683849822
+        "return": 1.4778012686380042
       },
       "FGL": {
         "startDate": "2026-02-09",
         "endDate": "2026-02-10",
-        "return": 0.5595959593614785
+        "return": 0.5595959600010683
       },
       "FGRU": {
         "startDate": "2026-02-26",
@@ -2233,27 +2313,27 @@
       "FLUX": {
         "startDate": "2026-10-01",
         "endDate": "2026-10-02",
-        "return": 0.5740285290439247
+        "return": 0.5740285288203981
       },
       "FLYE": {
         "startDate": "2025-11-28",
         "endDate": "2025-12-01",
-        "return": 2.5245535713124716
+        "return": 2.524553571506857
       },
       "FLYT": {
         "startDate": "2026-11-05",
         "endDate": "2026-11-06",
-        "return": 0.7296037292843744
+        "return": 0.7296037293293327
       },
       "FLYX": {
         "startDate": "2026-01-07",
         "endDate": "2026-01-08",
-        "return": 1.3025477706513082
+        "return": 1.302547770655769
       },
       "FMFC": {
         "startDate": "2026-07-30",
         "endDate": "2026-07-31",
-        "return": 1.4140948864967124
+        "return": 1.414094887232273
       },
       "FNGR": {
         "startDate": "2026-08-27",
@@ -2263,12 +2343,12 @@
       "FOFO": {
         "startDate": "2026-06-02",
         "endDate": "2026-06-03",
-        "return": 0.6433915213707699
+        "return": 0.6433915213239993
       },
       "FOXX": {
         "startDate": "2026-06-03",
         "endDate": "2026-06-04",
-        "return": 0.8356643357492883
+        "return": 0.8356643356892905
       },
       "FRMM": {
         "startDate": "2026-04-16",
@@ -2278,72 +2358,77 @@
       "FSLY": {
         "startDate": "2026-02-11",
         "endDate": "2026-02-12",
-        "return": 0.7228786251204689
+        "return": 0.7228786251193073
       },
       "FTFT": {
         "startDate": "2026-09-11",
         "endDate": "2026-09-14",
-        "return": 1.791666669330556
+        "return": 1.7916666628750004
       },
       "FTHM": {
         "startDate": "2026-06-16",
         "endDate": "2026-06-17",
-        "return": 0.7535545022556995
+        "return": 0.7535545023958581
       },
       "FULC": {
         "startDate": "2026-06-01",
         "endDate": "2026-06-02",
-        "return": -0.5109034268536408
+        "return": -0.5109034266646209
       },
       "FUSE": {
         "startDate": "2026-04-09",
         "endDate": "2026-04-10",
-        "return": 1.1529411764831003
+        "return": 1.1529411765114461
       },
       "FUTG": {
         "startDate": "2026-05-21",
         "endDate": "2026-05-22",
-        "return": -0.5637393767106127
+        "return": -0.5637393767467739
       },
       "FVN": {
         "startDate": "2026-08-21",
         "endDate": "2026-08-24",
-        "return": 0.526153846110897
+        "return": 0.5261538461228243
       },
       "GAUZ": {
         "startDate": "2026-08-05",
         "endDate": "2026-08-06",
-        "return": 0.6952532903501438
+        "return": 0.6952532901251318
       },
       "GCL": {
         "startDate": "2026-05-19",
         "endDate": "2026-05-20",
-        "return": 0.7245772527991425
+        "return": 0.7245772526042291
       },
       "GDC": {
         "startDate": "2026-05-06",
         "endDate": "2026-05-07",
-        "return": -0.8782258064775624
+        "return": -0.8782258063833941
+      },
+      "GDHG": {
+        "startDate": "2026-11-13",
+        "endDate": "2026-11-16",
+        "return": 0.9144553495075178
       },
       "GELS": {
         "startDate": "2026-06-10",
         "endDate": "2026-06-11",
-        "return": 1.9737609330070578
+        "return": 1.9737609329446064
       },
       "GIPR": {
         "startDate": "2026-08-21",
         "endDate": "2026-08-24",
-        "return": 1.5066622239165004
+        "return": 1.506662225929519
       },
       "GITS": {
         "startDate": "2026-01-26",
         "endDate": "2026-01-27",
-        "return": 1.1832460733465338
+        "return": 1.1832460732822705
       },
       "GLE": {
         "startDate": "2026-05-06",
         "endDate": "2026-05-07",
-        "return": 0.5207756233715353
+        "return": 0.5207756233756415
       },
       "GLND": {
         "startDate": "2026-09-18",
@@ -2353,132 +2438,127 @@
       "GLXG": {
         "startDate": "2026-06-10",
         "endDate": "2026-06-11",
-        "return": 1.1309292077019477
+        "return": 1.130929207752184
       },
       "GMM": {
         "startDate": "2026-07-09",
         "endDate": "2026-07-10",
-        "return": 1.470270274975603
+        "return": 1.470270268163338
       },
       "GNLN": {
         "startDate": "2026-08-17",
         "endDate": "2026-08-18",
-        "return": 0.5174129353233832
+        "return": 0.5174129349701044
       },
       "GNS": {
         "startDate": "2026-07-30",
         "endDate": "2026-07-31",
-        "return": 0.62836506883973
+        "return": 0.6283650686968756
       },
       "GOGO": {
         "startDate": "2026-11-05",
         "endDate": "2026-11-06",
-        "return": 0.7152317881974752
+        "return": 0.7152317877444556
       },
       "GORO": {
         "startDate": "2026-07-17",
         "endDate": "2026-07-20",
-        "return": 2.298245613946287
+        "return": 2.298245613993186
       },
       "GOSS": {
         "startDate": "2026-02-20",
         "endDate": "2026-02-23",
-        "return": -0.8012676056892654
+        "return": -0.8012676055716563
       },
       "GOVX": {
         "startDate": "2026-05-15",
         "endDate": "2026-05-18",
-        "return": 0.7967479679786305
+        "return": 0.7967479677779348
       },
       "GP": {
-        "startDate": "2026-01-08",
-        "endDate": "2026-01-09",
-        "return": 0.5103532277756309
+        "startDate": "2026-11-11",
+        "endDate": "2026-11-12",
+        "return": 1.7443105756358768
       },
       "GPCR": {
         "startDate": "2025-12-05",
         "endDate": "2025-12-08",
-        "return": 1.024884259330885
+        "return": 1.024884259220963
       },
       "GPUS": {
         "startDate": "2026-06-12",
         "endDate": "2026-06-15",
-        "return": 0.7548512287907012
+        "return": 0.7548512289566254
       },
       "GRAL": {
         "startDate": "2026-02-19",
         "endDate": "2026-02-20",
-        "return": -0.5054663646414561
+        "return": -0.5054663646253821
       },
       "GRI": {
         "startDate": "2025-12-10",
         "endDate": "2025-12-11",
-        "return": -0.5645454545454546
+        "return": -0.5645454545869902
       },
       "GRML": {
         "startDate": "2026-09-18",
         "endDate": "2026-09-21",
         "return": 2.3052631573450637
       },
-      "GSIW": {
-        "startDate": "2026-03-06",
-        "endDate": "2026-03-09",
-        "return": 2.4811320754262414
-      },
       "GSUN": {
         "startDate": "2026-07-28",
         "endDate": "2026-07-29",
-        "return": 0.6574358975291994
+        "return": 0.6574358979950663
       },
       "GUTS": {
         "startDate": "2026-01-28",
         "endDate": "2026-01-29",
-        "return": -0.6803825136594901
+        "return": -0.6803825136788753
       },
       "GVH": {
         "startDate": "2026-07-17",
         "endDate": "2026-07-20",
-        "return": -0.6890756302416585
+        "return": -0.6890756302487466
       },
       "HAIN": {
         "startDate": "2026-10-14",
         "endDate": "2026-10-15",
-        "return": -0.51092990984529
+        "return": -0.5109299097349906
       },
       "HAO": {
         "startDate": "2026-05-08",
         "endDate": "2026-05-11",
-        "return": -0.9383561644442109
+        "return": -0.9383561643514766
       },
       "HCAI": {
         "startDate": "2026-04-06",
         "endDate": "2026-04-07",
-        "return": 1.4233128836930735
+        "return": 1.423312883435583
       },
       "HCWB": {
         "startDate": "2026-05-14",
         "endDate": "2026-05-15",
-        "return": 2.620178041236077
+        "return": 2.6201780410519864
       },
       "HHS": {
         "startDate": "2026-08-13",
         "endDate": "2026-08-14",
-        "return": 0.53024911033446
+        "return": 0.5302491102990845
       },
       "HIHO": {
-        "startDate": "2025-12-22",
-        "endDate": "2025-12-23",
-        "return": 0.5060240964130933
+        "startDate": "2026-11-13",
+        "endDate": "2026-11-16",
+        "return": 0.528662420410785
       },
       "HIMZ": {
         "startDate": "2026-03-06",
         "endDate": "2026-03-09",
-        "return": 0.8125000002320479
+        "return": 0.8125000001848313
       },
       "HOWL": {
         "startDate": "2026-08-20",
         "endDate": "2026-08-21",
-        "return": 1.02574211530851
+        "return": 1.0257421150538013
       },
       "HQ": {
         "startDate": "2026-06-12",
@@ -2488,22 +2568,22 @@
       "HSCS": {
         "startDate": "2026-06-22",
         "endDate": "2026-06-23",
-        "return": 0.5536723162282007
+        "return": 0.5536723162838648
       },
       "HTCO": {
         "startDate": "2026-04-24",
         "endDate": "2026-04-27",
-        "return": 2.3973333335088904
+        "return": 2.397333333389218
       },
       "HUBC": {
         "startDate": "2026-05-28",
         "endDate": "2026-05-29",
-        "return": 1.3736372563474157
+        "return": 1.3736359932542292
       },
       "HURA": {
         "startDate": "2026-02-09",
         "endDate": "2026-02-10",
-        "return": 0.6047401556613805
+        "return": 0.6047401555881351
       },
       "HUTG": {
         "startDate": "2026-05-05",
@@ -2513,27 +2593,22 @@
       "HXHX": {
         "startDate": "2025-12-19",
         "endDate": "2025-12-22",
-        "return": 2.739130434830473
+        "return": 2.7391304347347334
       },
       "HYFM": {
         "startDate": "2026-07-31",
         "endDate": "2026-08-03",
-        "return": 2.9814814817356647
+        "return": 2.9814814815532578
       },
       "IBG": {
         "startDate": "2026-03-12",
         "endDate": "2026-03-13",
-        "return": -0.5528455282935753
-      },
-      "IBO": {
-        "startDate": "2026-03-19",
-        "endDate": "2026-03-20",
-        "return": 0.6846652267310596
+        "return": -0.5528455284334226
       },
       "IBTA": {
         "startDate": "2026-08-03",
         "endDate": "2026-08-04",
-        "return": 0.5191212368557767
+        "return": 0.5191212368259246
       },
       "IBX": {
         "startDate": "2026-07-13",
@@ -2543,87 +2618,97 @@
       "ICCM": {
         "startDate": "2026-06-16",
         "endDate": "2026-06-17",
-        "return": 2.0046948347371805
+        "return": 2.0046948358352448
+      },
+      "ICMB": {
+        "startDate": "2026-11-11",
+        "endDate": "2026-11-12",
+        "return": 0.7149328589217527
+      },
+      "IHRT": {
+        "startDate": "2026-11-09",
+        "endDate": "2026-11-10",
+        "return": -0.6502824858033898
       },
       "IMCC": {
         "startDate": "2026-09-17",
         "endDate": "2026-09-18",
-        "return": 1.431034484524376
+        "return": 1.4310344821432817
       },
       "IMMP": {
         "startDate": "2026-03-05",
         "endDate": "2026-03-13",
-        "return": -0.8244202898503982
+        "return": -0.8244202898762862
       },
       "IMRN": {
         "startDate": "2026-09-03",
         "endDate": "2026-09-04",
-        "return": 0.6216216216135377
+        "return": 0.6216216215703432
       },
       "INBS": {
         "startDate": "2025-12-30",
         "endDate": "2025-12-31",
-        "return": 1.3243902438819992
+        "return": 1.3243902438852473
       },
       "INDP": {
         "startDate": "2026-06-03",
         "endDate": "2026-06-04",
-        "return": 1.1493212668926023
+        "return": 1.1493212669066972
       },
       "INHD": {
         "startDate": "2026-06-05",
         "endDate": "2026-06-08",
-        "return": 36.60952440975239
+        "return": 36.60952369916952
       },
       "INLF": {
         "startDate": "2026-01-29",
         "endDate": "2026-01-30",
-        "return": 2.862894450171274
-      },
-      "INM": {
-        "startDate": "2026-05-18",
-        "endDate": "2026-05-19",
-        "return": 1.3505215217404682
+        "return": 2.8628944504644607
       },
       "INO": {
         "startDate": "2026-10-30",
         "endDate": "2026-11-02",
-        "return": 2.137450199593806
+        "return": 2.137450198978359
       },
       "INOD": {
         "startDate": "2026-05-07",
         "endDate": "2026-05-08",
-        "return": 0.8599912355986508
+        "return": 0.8599912356632535
       },
       "INTJ": {
         "startDate": "2026-02-03",
         "endDate": "2026-02-04",
-        "return": -0.948119306566602
+        "return": -0.9481193064443232
       },
       "INTW": {
         "startDate": "2026-10-29",
         "endDate": "2026-10-30",
-        "return": -0.577790304392203
+        "return": -0.577790304399717
       },
       "INV": {
         "startDate": "2026-08-13",
         "endDate": "2026-08-14",
-        "return": -0.5513888889368384
+        "return": -0.5513888889020842
+      },
+      "IOTR": {
+        "startDate": "2026-01-21",
+        "endDate": "2026-01-22",
+        "return": 0.7406143344372385
       },
       "IPHA": {
         "startDate": "2026-05-13",
         "endDate": "2026-05-14",
-        "return": 0.6439393940747244
+        "return": 0.6439393938714992
       },
       "IPST": {
         "startDate": "2026-08-14",
         "endDate": "2026-08-17",
-        "return": 2.3589382183200422
+        "return": 2.358938242870396
       },
       "IRE": {
         "startDate": "2026-07-29",
         "endDate": "2026-07-30",
-        "return": 0.5966101679958724
+        "return": 0.5966101692763528
       },
       "IREG": {
         "startDate": "2026-07-29",
@@ -2633,7 +2718,7 @@
       "IREX": {
         "startDate": "2026-07-29",
         "endDate": "2026-07-30",
-        "return": 0.6125150418233851
+        "return": 0.612515041609474
       },
       "IREZ": {
         "startDate": "2026-07-29",
@@ -2648,17 +2733,17 @@
       "IVDA": {
         "startDate": "2026-06-15",
         "endDate": "2026-06-16",
-        "return": 0.6287160023734097
+        "return": 0.6287160025167717
       },
       "IVF": {
         "startDate": "2026-01-16",
         "endDate": "2026-01-20",
-        "return": 1.9172821264154134
+        "return": 1.9172821267883497
       },
       "IZM": {
         "startDate": "2026-03-26",
         "endDate": "2026-03-27",
-        "return": 0.9453660693939394
+        "return": 0.9453660692930541
       },
       "JAGU": {
         "startDate": "2026-03-30",
@@ -2668,67 +2753,67 @@
       "JAGX": {
         "startDate": "2026-09-21",
         "endDate": "2026-09-22",
-        "return": 11.906367056108044
+        "return": 11.906367136916826
       },
       "JANX": {
         "startDate": "2025-12-01",
         "endDate": "2025-12-02",
-        "return": -0.5333921741880242
+        "return": -0.5333921741496206
       },
       "JBDI": {
         "startDate": "2026-10-09",
         "endDate": "2026-10-13",
-        "return": 2.4299999998055997
+        "return": 2.429999999697
       },
       "JCSE": {
         "startDate": "2026-01-02",
         "endDate": "2026-01-05",
-        "return": 0.8598130840425162
+        "return": 0.8598130840052405
       },
       "JDZG": {
         "startDate": "2026-02-12",
         "endDate": "2026-02-13",
-        "return": 1.2544378698758027
+        "return": 1.2544378698461536
       },
       "JEM": {
         "startDate": "2026-06-29",
         "endDate": "2026-06-30",
-        "return": 2.675925925832407
+        "return": 2.6759259252045373
       },
       "JLHL": {
         "startDate": "2026-07-08",
         "endDate": "2026-07-09",
-        "return": 3.17973856232246
+        "return": 3.1797385620197396
       },
       "JWEL": {
         "startDate": "2026-08-07",
         "endDate": "2026-08-10",
-        "return": 1.5806451612836008
+        "return": 1.5806451613001453
       },
       "JXG": {
         "startDate": "2025-12-08",
         "endDate": "2025-12-09",
-        "return": 0.6789883268989358
+        "return": 0.6789883268989032
       },
       "JYD": {
         "startDate": "2026-05-18",
         "endDate": "2026-05-19",
-        "return": -0.6594202898243542
+        "return": -0.6594202898620247
       },
       "JZ": {
         "startDate": "2026-05-29",
         "endDate": "2026-06-01",
-        "return": 3.2582417585833614
+        "return": 3.2582417582692305
       },
       "JZXN": {
         "startDate": "2026-02-09",
         "endDate": "2026-02-10",
-        "return": 0.8970588232129453
+        "return": 0.8970588237349699
       },
       "KD": {
         "startDate": "2026-02-06",
         "endDate": "2026-02-09",
-        "return": -0.5491698594611933
+        "return": -0.5491698595197145
       },
       "KEEX": {
         "startDate": "2026-07-29",
@@ -2738,47 +2823,32 @@
       "KIDZ": {
         "startDate": "2026-07-02",
         "endDate": "2026-07-06",
-        "return": 0.5443447718910783
+        "return": 0.5443447526140053
       },
       "KITT": {
         "startDate": "2025-12-02",
         "endDate": "2025-12-03",
-        "return": 1.158870744740565
-      },
-      "KNRX": {
-        "startDate": "2026-09-25",
-        "endDate": "2026-09-28",
-        "return": 3.046052631367469
+        "return": 1.1588707445499358
       },
       "KOD": {
         "startDate": "2026-09-25",
         "endDate": "2026-09-28",
-        "return": 1.7795981453471708
-      },
-      "KPTI": {
-        "startDate": "2026-10-30",
-        "endDate": "2026-11-02",
-        "return": -0.8308157099864641
-      },
-      "KRRO": {
-        "startDate": "2025-11-12",
-        "endDate": "2025-11-13",
-        "return": -0.7931253978136029
+        "return": 1.7795981452856542
       },
       "KTTA": {
         "startDate": "2025-11-25",
         "endDate": "2025-11-26",
-        "return": 1.1739130436780298
+        "return": 1.1739130435300797
       },
       "KXIN": {
         "startDate": "2026-01-29",
         "endDate": "2026-01-30",
-        "return": -0.881539980379801
+        "return": -0.8815399802426604
       },
       "KZIA": {
         "startDate": "2025-11-24",
         "endDate": "2025-11-25",
-        "return": 0.5136094673812541
+        "return": 0.5136094674104705
       },
       "LABT": {
         "startDate": "2026-11-04",
@@ -2788,62 +2858,62 @@
       "LASE": {
         "startDate": "2026-06-01",
         "endDate": "2026-06-02",
-        "return": 1.6091644202312279
+        "return": 1.6091644203505293
       },
       "LBGJ": {
         "startDate": "2026-07-17",
         "endDate": "2026-07-20",
-        "return": -0.9077593359996409
+        "return": -0.907759336957468
       },
       "LFCR": {
         "startDate": "2026-09-25",
         "endDate": "2026-09-28",
-        "return": 0.5523809523839545
+        "return": 0.5523809523491994
       },
       "LFS": {
-        "startDate": "2025-11-10",
-        "endDate": "2025-11-11",
-        "return": 5.767857142979784
+        "startDate": "2026-05-21",
+        "endDate": "2026-05-22",
+        "return": 0.8933333331641602
       },
       "LGCL": {
         "startDate": "2026-06-29",
         "endDate": "2026-06-30",
-        "return": 1.1721263355398652
+        "return": 1.1721263353662978
       },
       "LGHL": {
         "startDate": "2025-12-08",
         "endDate": "2025-12-09",
-        "return": 0.8591224019448
+        "return": 0.859122401862215
       },
       "LGPS": {
         "startDate": "2026-08-26",
         "endDate": "2026-08-27",
-        "return": 0.7485333027084753
+        "return": 0.7485333027227408
       },
       "LGVN": {
         "startDate": "2026-03-09",
         "endDate": "2026-03-10",
-        "return": 0.6827195465877265
+        "return": 0.6827195468193641
       },
       "LHAI": {
         "startDate": "2026-06-30",
         "endDate": "2026-07-01",
-        "return": 3.1515151535387966
+        "return": 3.1515151522651523
       },
       "LHSW": {
         "startDate": "2026-07-02",
         "endDate": "2026-07-06",
-        "return": 2.7777777764296294
+        "return": 2.7777777792079013
       },
       "LICN": {
-        "startDate": "2026-05-19",
-        "endDate": "2026-05-20",
-        "return": -0.614840989349299
+        "startDate": "2026-11-09",
+        "endDate": "2026-11-10",
+        "return": -0.8629508200007485
       },
       "LIMN": {
         "startDate": "2026-02-02",
         "endDate": "2026-02-03",
-        "return": 0.8735773069514972
+        "return": 0.8735773068803498
       },
       "LINT": {
         "startDate": "2026-10-29",
@@ -2853,72 +2923,82 @@
       "LNKS": {
         "startDate": "2026-10-09",
         "endDate": "2026-10-12",
-        "return": 1.3837026130381829
+        "return": 1.383702611630362
       },
       "LNZA": {
         "startDate": "2026-04-06",
         "endDate": "2026-04-07",
-        "return": 0.5251319077891068
+        "return": 0.5251319077873806
       },
       "LOCL": {
         "startDate": "2026-04-20",
         "endDate": "2026-04-21",
-        "return": 0.5478723403229404
+        "return": 0.5478723404913988
       },
       "LPCN": {
         "startDate": "2026-04-01",
         "endDate": "2026-04-02",
-        "return": -0.7783783783834695
+        "return": -0.7783783783756173
       },
       "LQDA": {
         "startDate": "2026-09-29",
         "endDate": "2026-09-30",
-        "return": -0.5719337954449002
+        "return": -0.5719337954506442
       },
       "LRMR": {
         "startDate": "2026-02-24",
         "endDate": "2026-02-25",
-        "return": 0.6124661245763829
+        "return": 0.6124661246686718
       },
       "LSTA": {
         "startDate": "2026-01-20",
         "endDate": "2026-01-21",
-        "return": 0.8657407406571287
+        "return": 0.8657407406660986
       },
       "LUCY": {
         "startDate": "2026-08-21",
         "endDate": "2026-08-24",
-        "return": 0.6376663253654766
+        "return": 0.6376663253943193
       },
       "LVLU": {
         "startDate": "2026-01-09",
         "endDate": "2026-01-12",
-        "return": 0.7946824225180429
+        "return": 0.7946824225511122
       },
       "LVWR": {
         "startDate": "2026-07-23",
         "endDate": "2026-07-24",
-        "return": 0.8961038958445606
+        "return": 0.8961038961933885
+      },
+      "LXEH": {
+        "startDate": "2026-01-29",
+        "endDate": "2026-01-30",
+        "return": 0.6350048215839128
       },
       "LZMH": {
         "startDate": "2026-04-16",
         "endDate": "2026-04-17",
-        "return": -0.8407339450009246
+        "return": -0.840733944971627
+      },
+      "MACI": {
+        "startDate": "2026-11-19",
+        "endDate": "2026-11-20",
+        "return": 0.6219512194821863
       },
       "MAMO": {
         "startDate": "2026-02-02",
         "endDate": "2026-02-03",
-        "return": -0.5949367088620374
+        "return": -0.5949367088607596
       },
       "MASK": {
         "startDate": "2026-05-27",
         "endDate": "2026-05-28",
-        "return": 1.9927536220136264
+        "return": 1.9927536231823857
       },
       "MB": {
         "startDate": "2026-08-06",
         "endDate": "2026-08-07",
-        "return": 1.3786666666684355
+        "return": 1.3786666668755285
       },
       "MBAI": {
         "startDate": "2026-01-23",
@@ -2928,117 +3008,122 @@
       "MBRX": {
         "startDate": "2026-07-30",
         "endDate": "2026-07-31",
-        "return": -0.6078431370135765
+        "return": -0.6078431366674596
       },
       "MCRP": {
         "startDate": "2025-12-02",
         "endDate": "2025-12-03",
-        "return": 0.5128205126822816
+        "return": 0.512820512674359
       },
       "MDCX": {
         "startDate": "2026-03-04",
         "endDate": "2026-03-05",
-        "return": -0.5087681160294687
+        "return": -0.5087681158700226
       },
       "MDXH": {
         "startDate": "2026-08-13",
         "endDate": "2026-08-14",
-        "return": 0.7489177494885308
+        "return": 0.7489177482416933
       },
       "MEGL": {
         "startDate": "2026-10-26",
         "endDate": "2026-10-27",
-        "return": -0.5344972067089666
+        "return": -0.5344972067299163
       },
       "MENS": {
         "startDate": "2025-12-16",
         "endDate": "2025-12-17",
-        "return": -0.8103896102728504
-      },
-      "MERC": {
-        "startDate": "2026-11-02",
-        "endDate": "2026-11-03",
-        "return": 0.6825396817344418
+        "return": -0.8103896104742521
       },
       "MGLD": {
         "startDate": "2026-09-24",
         "endDate": "2026-09-25",
-        "return": 0.9301930193938452
+        "return": 0.9301930193019303
       },
       "MGN": {
         "startDate": "2026-09-04",
         "endDate": "2026-09-09",
-        "return": 1.7470119168624314
+        "return": 1.747012026832909
       },
       "MGRT": {
         "startDate": "2025-12-16",
         "endDate": "2025-12-17",
-        "return": 1.4392523364007248
+        "return": 1.4392523366254957
       },
       "MGRX": {
         "startDate": "2026-03-20",
         "endDate": "2026-03-23",
-        "return": 0.9981481467662552
+        "return": 0.9981481474079561
       },
       "MI": {
         "startDate": "2026-10-02",
         "endDate": "2026-10-05",
-        "return": 6.829977638825879
+        "return": 6.829977672101857
       },
       "MKDW": {
         "startDate": "2026-03-24",
         "endDate": "2026-03-25",
-        "return": 0.7035830619836159
+        "return": 0.703583061792691
       },
       "MNDR": {
         "startDate": "2026-10-09",
         "endDate": "2026-10-12",
-        "return": 2.5764705853582006
+        "return": 2.5764705884120143
+      },
+      "MNTK": {
+        "startDate": "2026-11-09",
+        "endDate": "2026-11-10",
+        "return": -0.5719424460435808
       },
       "MNTN": {
         "startDate": "2026-11-04",
         "endDate": "2026-11-05",
-        "return": -0.5467695275257519
+        "return": -0.5467695274053409
       },
       "MNTS": {
         "startDate": "2026-05-22",
         "endDate": "2026-05-26",
-        "return": 1.0975609755355502
+        "return": 1.097560975521267
       },
       "MOBX": {
         "startDate": "2026-03-02",
         "endDate": "2026-03-03",
-        "return": 5.327683614908299
+        "return": 5.327683616599046
       },
       "MOVE": {
-        "startDate": "2025-11-07",
-        "endDate": "2025-11-10",
-        "return": 1.4968553458888887
+        "startDate": "2026-01-22",
+        "endDate": "2026-01-23",
+        "return": 1.401721664144541
       },
       "MPLT": {
         "startDate": "2026-07-24",
         "endDate": "2026-07-27",
-        "return": -0.7290754923264922
+        "return": -0.7290754923229026
       },
       "MPU": {
-        "startDate": "2026-06-08",
-        "endDate": "2026-06-09",
-        "return": 0.5186956526562381
+        "startDate": "2026-11-18",
+        "endDate": "2026-11-19",
+        "return": 0.6760563378998452
       },
       "MREO": {
         "startDate": "2025-12-26",
         "endDate": "2025-12-29",
-        "return": -0.8764502164571428
+        "return": -0.876450216436738
+      },
+      "MRKR": {
+        "startDate": "2026-11-18",
+        "endDate": "2026-11-19",
+        "return": 0.5471167370276857
       },
       "MRNA": {
         "startDate": "2026-08-18",
         "endDate": "2026-08-19",
-        "return": 1.7696950444968391
+        "return": 1.7696950445225799
       },
       "MRNO": {
         "startDate": "2026-05-14",
         "endDate": "2026-05-15",
-        "return": 0.9423868312361345
+        "return": 0.9423868312757202
       },
       "MRNX": {
         "startDate": "2026-08-18",
@@ -3048,97 +3133,107 @@
       "MRNY": {
         "startDate": "2026-08-18",
         "endDate": "2026-08-19",
-        "return": 1.6923076922334515
+        "return": 1.6923076923295635
       },
       "MRVU": {
         "startDate": "2026-06-01",
         "endDate": "2026-06-02",
         "return": 0.6511072802014473
       },
-      "MSGM": {
-        "startDate": "2025-11-06",
-        "endDate": "2025-11-07",
-        "return": 0.7077625570999999
-      },
       "MSOS": {
         "startDate": "2025-12-11",
         "endDate": "2025-12-12",
-        "return": 0.5425531915822885
+        "return": 0.5425531914670723
       },
       "MSOX": {
         "startDate": "2025-12-11",
         "endDate": "2025-12-12",
-        "return": 1.0785340314450593
+        "return": 1.0785340313874987
+      },
+      "MSS": {
+        "startDate": "2026-11-19",
+        "endDate": "2026-11-20",
+        "return": 0.632047474792877
       },
       "MSTP": {
         "startDate": "2026-02-05",
         "endDate": "2026-02-06",
-        "return": 0.5345056407409972
+        "return": 0.5345056406619717
       },
       "MSTU": {
         "startDate": "2026-02-05",
         "endDate": "2026-02-06",
-        "return": 0.5123287673541228
+        "return": 0.5123287669080352
       },
       "MSTX": {
         "startDate": "2026-02-05",
         "endDate": "2026-02-06",
-        "return": 0.5209580837529706
+        "return": 0.5209580836321273
       },
       "MSTZ": {
         "startDate": "2026-02-05",
         "endDate": "2026-02-06",
-        "return": -0.5225644699127088
+        "return": -0.5225644699080617
       },
       "MTEN": {
         "startDate": "2026-06-05",
         "endDate": "2026-06-08",
-        "return": 0.8130840814918336
+        "return": 0.8130841254502579
       },
       "MTVA": {
         "startDate": "2026-05-18",
         "endDate": "2026-05-19",
-        "return": 0.6936936941262477
+        "return": 0.6936936944099124
       },
       "MVLL": {
         "startDate": "2026-06-01",
         "endDate": "2026-06-02",
-        "return": 0.6499695095399252
+        "return": 0.6499695095354645
+      },
+      "MVST": {
+        "startDate": "2026-11-09",
+        "endDate": "2026-11-10",
+        "return": -0.6434008095113587
+      },
+      "MWC": {
+        "startDate": "2026-05-19",
+        "endDate": "2026-05-20",
+        "return": 0.5148305085458336
       },
       "MXL": {
         "startDate": "2026-04-23",
         "endDate": "2026-04-24",
-        "return": 0.761167883179362
+        "return": 0.7611678832011548
       },
       "MYND": {
         "startDate": "2026-05-28",
         "endDate": "2026-05-29",
-        "return": 1.1449579830593382
+        "return": 1.1449579832843653
       },
       "MYSE": {
         "startDate": "2026-04-15",
         "endDate": "2026-04-16",
-        "return": 1.2916666667360532
+        "return": 1.2916666667979166
       },
       "NAMI": {
         "startDate": "2026-08-06",
         "endDate": "2026-08-07",
-        "return": 0.5154639179679563
+        "return": 0.5154639172133064
       },
       "NAMM": {
         "startDate": "2026-01-20",
         "endDate": "2026-01-21",
-        "return": 1.306122448969846
+        "return": 1.306122448868555
       },
       "NBIG": {
         "startDate": "2026-08-11",
         "endDate": "2026-08-12",
-        "return": 0.6806722688956568
+        "return": 0.6806722688624163
       },
       "NBIL": {
         "startDate": "2026-08-11",
         "endDate": "2026-08-12",
-        "return": 0.6827619507481038
+        "return": 0.6827619507647675
       },
       "NBIZ": {
         "startDate": "2026-08-11",
@@ -3148,32 +3243,32 @@
       "NCI": {
         "startDate": "2026-02-10",
         "endDate": "2026-02-11",
-        "return": 2.3846153844483235
+        "return": 2.3846153846153846
       },
       "NCPL": {
         "startDate": "2026-08-24",
         "endDate": "2026-08-25",
-        "return": 1.2682831444944997
+        "return": 1.2682831444634992
       },
       "NCRA": {
         "startDate": "2026-07-28",
         "endDate": "2026-07-29",
-        "return": 1.181818182447552
+        "return": 1.1818181835689767
       },
       "NCT": {
         "startDate": "2026-09-02",
         "endDate": "2026-09-03",
-        "return": -0.8965918367452458
+        "return": -0.8965918368188248
       },
       "NDLS": {
         "startDate": "2026-03-25",
         "endDate": "2026-03-26",
-        "return": 0.5561056105901965
+        "return": 0.5561056105369295
       },
       "NEBX": {
         "startDate": "2026-08-11",
         "endDate": "2026-08-12",
-        "return": 0.6850542196868425
+        "return": 0.6850542197209508
       },
       "NEXR": {
         "startDate": "2026-06-24",
@@ -3183,67 +3278,72 @@
       "NINE": {
         "startDate": "2026-01-30",
         "endDate": "2026-03-31",
-        "return": 12.986013985976408
+        "return": 12.986013985859568
       },
       "NIPG": {
         "startDate": "2026-07-20",
         "endDate": "2026-07-21",
-        "return": 0.5889830507537375
+        "return": 0.5889830501532605
       },
       "NIVF": {
         "startDate": "2026-09-29",
         "endDate": "2026-09-30",
-        "return": 1.3333330538333699
+        "return": 1.3333334893333433
       },
       "NKTR": {
         "startDate": "2026-02-09",
         "endDate": "2026-02-10",
-        "return": 0.5106555166296638
+        "return": 0.5106555165676563
       },
       "NMRA": {
         "startDate": "2026-06-15",
         "endDate": "2026-06-16",
-        "return": 0.7058501915853692
+        "return": 0.7058501914838711
+      },
+      "NNOX": {
+        "startDate": "2026-11-09",
+        "endDate": "2026-11-10",
+        "return": 0.5980308232954323
       },
       "NOWL": {
         "startDate": "2026-10-28",
         "endDate": "2026-10-29",
-        "return": -0.5361305362367731
+        "return": -0.5361305362651827
       },
       "NPT": {
         "startDate": "2026-06-05",
         "endDate": "2026-06-08",
-        "return": 2.837209302478908
+        "return": 2.8372093026068144
       },
       "NTCL": {
         "startDate": "2026-05-26",
         "endDate": "2026-05-27",
-        "return": 1.1014767137298715
+        "return": 1.101476713355876
       },
       "NUWE": {
         "startDate": "2026-07-29",
         "endDate": "2026-07-30",
-        "return": 1.3544973583925142
+        "return": 1.3544973506269842
       },
       "NVEC": {
         "startDate": "2026-07-22",
         "endDate": "2026-07-23",
-        "return": 0.5483387171455316
+        "return": 0.5483387171662126
       },
       "NWGL": {
         "startDate": "2026-10-13",
         "endDate": "2026-10-14",
-        "return": -0.7815126050493044
+        "return": -0.7815126050657417
       },
       "NXL": {
         "startDate": "2026-09-30",
         "endDate": "2026-10-01",
-        "return": 0.7640186918119212
+        "return": 0.7640186920341709
       },
       "NXTC": {
         "startDate": "2026-07-13",
         "endDate": "2026-07-14",
-        "return": 2.0183486236011197
+        "return": 2.018348623341587
       },
       "NXTS": {
         "startDate": "2026-06-18",
@@ -3253,12 +3353,7 @@
       "NXTT": {
         "startDate": "2026-03-24",
         "endDate": "2026-03-25",
-        "return": 0.7700000012091599
-      },
-      "NXXT": {
-        "startDate": "2026-05-18",
-        "endDate": "2026-05-19",
-        "return": 1.0002439025707628
+        "return": 0.7700000000662901
       },
       "OBAI": {
         "startDate": "2026-06-15",
@@ -3268,22 +3363,22 @@
       "OCC": {
         "startDate": "2026-06-05",
         "endDate": "2026-06-08",
-        "return": 0.5447154471458531
+        "return": 0.5447154471469644
       },
       "OCG": {
         "startDate": "2025-12-08",
         "endDate": "2025-12-09",
-        "return": 2.9198473284123305
+        "return": 2.9198473282574806
       },
       "OESX": {
         "startDate": "2026-08-04",
         "endDate": "2026-08-05",
-        "return": 0.5442307693207451
+        "return": 0.5442307692104105
       },
       "OFAL": {
         "startDate": "2026-08-11",
         "endDate": "2026-08-12",
-        "return": 0.9068984873367572
+        "return": 0.9068984861144367
       },
       "OIO": {
         "startDate": "2026-04-23",
@@ -3298,12 +3393,7 @@
       "OLB": {
         "startDate": "2026-02-13",
         "endDate": "2026-02-17",
-        "return": 2.5654059260023163
-      },
-      "OLMA": {
-        "startDate": "2025-11-17",
-        "endDate": "2025-11-18",
-        "return": 1.363849765245805
+        "return": 2.565405926171895
       },
       "OLOX": {
         "startDate": "2026-05-28",
@@ -3313,22 +3403,22 @@
       "OMER": {
         "startDate": "2025-12-23",
         "endDate": "2025-12-24",
-        "return": 0.7554285715153737
+        "return": 0.7554285713709548
       },
       "OMEX": {
         "startDate": "2026-04-07",
         "endDate": "2026-04-08",
-        "return": 0.5033072759684767
+        "return": 0.5033072760787696
       },
       "OMH": {
         "startDate": "2026-11-03",
         "endDate": "2026-11-04",
-        "return": 4.3253424609151345
+        "return": 4.32534246610411
       },
       "ONCO": {
         "startDate": "2026-05-18",
         "endDate": "2026-05-19",
-        "return": -0.6156362458028726
+        "return": -0.6156362443627024
       },
       "ONDG": {
         "startDate": "2026-05-13",
@@ -3348,12 +3438,17 @@
       "ONEG": {
         "startDate": "2026-10-29",
         "endDate": "2026-10-30",
-        "return": 1.0814710765635818
+        "return": 1.0814710764919098
       },
       "ONFO": {
-        "startDate": "2026-04-15",
-        "endDate": "2026-04-16",
-        "return": 1.2488755622470302
+        "startDate": "2026-11-12",
+        "endDate": "2026-11-13",
+        "return": 1.2887115722346794
+      },
+      "OPTT": {
+        "startDate": "2026-11-12",
+        "endDate": "2026-11-13",
+        "return": -0.5295836372451781
       },
       "OPTU": {
         "startDate": "2026-05-29",
@@ -3363,102 +3458,92 @@
       "ORKT": {
         "startDate": "2025-12-05",
         "endDate": "2025-12-08",
-        "return": 1.476352428630904
+        "return": 1.4763524283936782
       },
       "OSS": {
         "startDate": "2026-05-05",
         "endDate": "2026-05-06",
-        "return": 0.5690890481155673
+        "return": 0.5690890481220889
       },
       "OTLK": {
         "startDate": "2025-12-31",
         "endDate": "2026-01-02",
-        "return": -0.5822784809965871
-      },
-      "PACS": {
-        "startDate": "2025-11-19",
-        "endDate": "2025-11-20",
-        "return": 0.5531788473414798
+        "return": -0.5822784809900657
       },
       "PASW": {
         "startDate": "2026-01-08",
         "endDate": "2026-01-09",
-        "return": -0.6765324276598734
+        "return": -0.6765324276063878
       },
       "PAVM": {
         "startDate": "2026-01-20",
         "endDate": "2026-01-21",
-        "return": 0.9466882069698179
+        "return": 0.9466882066673794
       },
       "PAVS": {
         "startDate": "2025-11-28",
         "endDate": "2025-12-01",
-        "return": -0.9257142857057916
+        "return": -0.9257142856900518
       },
       "PBM": {
         "startDate": "2026-04-15",
         "endDate": "2026-04-16",
-        "return": 1.038194444576996
+        "return": 1.0381944446764386
       },
       "PCLA": {
         "startDate": "2026-05-21",
         "endDate": "2026-05-22",
-        "return": 1.942222222619364
+        "return": 1.9422222219989633
       },
       "PCSA": {
         "startDate": "2025-12-16",
         "endDate": "2025-12-17",
-        "return": 1.2229617303683527
+        "return": 1.2229617305710914
       },
       "PDSB": {
         "startDate": "2026-09-15",
         "endDate": "2026-09-16",
-        "return": 0.6924654023830528
+        "return": 0.6924654023324719
       },
       "PEPG": {
-        "startDate": "2026-03-30",
-        "endDate": "2026-03-31",
-        "return": -0.5815602837218249
+        "startDate": "2026-11-09",
+        "endDate": "2026-11-10",
+        "return": 0.9288702929262374
       },
       "PETS": {
         "startDate": "2025-12-10",
         "endDate": "2025-12-11",
-        "return": 0.6836158191730664
+        "return": 0.6836158192228718
       },
       "PFAI": {
         "startDate": "2026-10-06",
         "endDate": "2026-10-07",
-        "return": 1.1666666667224357
+        "return": 1.1666666667000003
       },
       "PFSA": {
         "startDate": "2026-08-17",
         "endDate": "2026-08-18",
-        "return": 5.066225143166308
+        "return": 5.066225218162252
       },
       "PIII": {
         "startDate": "2026-05-14",
         "endDate": "2026-05-15",
-        "return": 1.8014888335847532
+        "return": 1.8014888339106272
       },
       "PLAG": {
         "startDate": "2026-08-10",
         "endDate": "2026-08-11",
-        "return": 9.27046137488946
-      },
-      "PLCE": {
-        "startDate": "2026-10-27",
-        "endDate": "2026-10-28",
-        "return": -0.5433980582023957
+        "return": 9.270461373240005
       },
       "PLRZ": {
         "startDate": "2025-12-01",
         "endDate": "2025-12-02",
-        "return": 1.3196202531326309
+        "return": 1.3196202531044494
       },
       "PLSE": {
         "startDate": "2026-02-05",
         "endDate": "2026-02-06",
-        "return": 0.5157048939888502
+        "return": 0.5157048940528071
       },
       "PLSM": {
         "startDate": "2026-06-23",
@@ -3468,22 +3553,22 @@
       "PLTA": {
         "startDate": "2026-08-03",
         "endDate": "2026-08-04",
-        "return": 0.5801104970831623
+        "return": 0.5801104970352751
       },
       "PLTG": {
         "startDate": "2026-08-03",
         "endDate": "2026-08-04",
-        "return": 0.5813492062655983
+        "return": 0.5813492061941872
       },
       "PLTU": {
         "startDate": "2026-08-03",
         "endDate": "2026-08-04",
-        "return": 0.5787249032336799
+        "return": 0.5787249029750605
       },
       "PLTZ": {
         "startDate": "2026-08-03",
         "endDate": "2026-08-04",
-        "return": -0.5871304348100316
+        "return": -0.5871304348396096
       },
       "PLU": {
         "startDate": "2026-06-04",
@@ -3498,32 +3583,32 @@
       "PMAX": {
         "startDate": "2026-05-05",
         "endDate": "2026-05-06",
-        "return": 0.952830189319509
+        "return": 0.9528301888620505
       },
       "PMCB": {
         "startDate": "2025-12-03",
         "endDate": "2025-12-04",
-        "return": 0.542187101713731
+        "return": 0.5421871016759057
       },
       "PMI": {
         "startDate": "2026-08-24",
         "endDate": "2026-08-25",
-        "return": 0.8615984397060445
+        "return": 0.8615984416074842
       },
       "PMN": {
         "startDate": "2026-10-29",
         "endDate": "2026-10-30",
-        "return": -0.701263537957534
+        "return": -0.7012635379308614
       },
       "PN": {
         "startDate": "2026-07-21",
         "endDate": "2026-07-22",
-        "return": 1.317617865999487
+        "return": 1.3176178660877538
       },
       "POAS": {
-        "startDate": "2026-02-12",
-        "endDate": "2026-02-13",
-        "return": -0.8348909657436699
+        "startDate": "2026-11-11",
+        "endDate": "2026-11-12",
+        "return": 2.3418452188144805
       },
       "POEL": {
         "startDate": "2026-05-13",
@@ -3533,87 +3618,82 @@
       "POM": {
         "startDate": "2026-10-20",
         "endDate": "2026-10-21",
-        "return": 3.5276774668308812
+        "return": 3.5276775114508423
       },
       "PPCB": {
         "startDate": "2026-08-26",
         "endDate": "2026-08-27",
-        "return": 1.0841121509666127
+        "return": 1.0841121503640974
       },
       "PRFX": {
         "startDate": "2026-05-28",
         "endDate": "2026-05-29",
-        "return": 1.1897810221049605
+        "return": 1.189781021833535
       },
       "PRIM": {
         "startDate": "2026-05-05",
         "endDate": "2026-05-06",
-        "return": -0.5011334516338647
+        "return": -0.5011334515983275
       },
       "PRSO": {
         "startDate": "2026-03-05",
         "endDate": "2026-03-06",
-        "return": 1.515413070108345
+        "return": 1.5154130701712516
       },
       "PSIG": {
         "startDate": "2026-06-25",
         "endDate": "2026-06-26",
-        "return": -0.8771186440827506
+        "return": -0.877118644058505
       },
       "PSNYW": {
         "startDate": "2026-07-15",
         "endDate": "2026-07-17",
-        "return": 1.3333777777633355
+        "return": 1.3333777776199947
       },
       "PTIR": {
         "startDate": "2026-08-03",
         "endDate": "2026-08-04",
-        "return": 0.5803402646881637
-      },
-      "PTLE": {
-        "startDate": "2026-03-20",
-        "endDate": "2026-03-23",
-        "return": 0.8758782202748732
+        "return": 0.5803402645483959
       },
       "PTN": {
         "startDate": "2025-11-20",
         "endDate": "2025-11-21",
-        "return": 0.5748792270476188
+        "return": 0.5748792270999998
       },
       "QBTX": {
         "startDate": "2026-05-20",
         "endDate": "2026-05-21",
-        "return": 0.6649916252909975
+        "return": 0.6649916247440268
       },
       "QBTZ": {
         "startDate": "2026-05-20",
         "endDate": "2026-05-21",
-        "return": -0.6668869794928596
+        "return": -0.6668869797335009
       },
       "QCLS": {
         "startDate": "2026-09-15",
         "endDate": "2026-09-16",
-        "return": 1.1844550196522405
+        "return": 1.1844550195155952
       },
       "QH": {
         "startDate": "2026-04-02",
         "endDate": "2026-06-01",
-        "return": 64.63829787005409
+        "return": 64.63829786213317
       },
       "QMCO": {
         "startDate": "2026-08-10",
         "endDate": "2026-08-11",
-        "return": 0.6468590831556522
+        "return": 0.6468590831562404
       },
       "QNTM": {
         "startDate": "2026-03-23",
         "endDate": "2026-03-24",
-        "return": 0.5258064516656411
+        "return": 0.5258064516502623
       },
       "QTTB": {
         "startDate": "2026-07-10",
         "endDate": "2026-07-13",
-        "return": 0.9072256913608212
+        "return": 0.9072256913682213
       },
       "QUCY": {
         "startDate": "2026-05-12",
@@ -3623,32 +3703,32 @@
       "QURE": {
         "startDate": "2026-06-16",
         "endDate": "2026-06-17",
-        "return": 0.784364579502618
+        "return": 0.7843645796061673
       },
       "RADX": {
         "startDate": "2025-12-12",
         "endDate": "2025-12-15",
-        "return": 1.49530516425285
+        "return": 1.4953051642502198
       },
       "RAIN": {
-        "startDate": "2026-09-21",
-        "endDate": "2026-09-22",
-        "return": 0.5431164894309131
+        "startDate": "2026-11-12",
+        "endDate": "2026-11-13",
+        "return": 0.5830694539029035
       },
       "RAYA": {
         "startDate": "2026-04-09",
         "endDate": "2026-04-10",
-        "return": 1.0794136943671737
+        "return": 1.0794136955267546
       },
       "RBLU": {
         "startDate": "2026-07-30",
         "endDate": "2026-07-31",
-        "return": -0.5446685880805924
+        "return": -0.5446685877850221
       },
       "RBNE": {
         "startDate": "2026-03-23",
         "endDate": "2026-03-24",
-        "return": 0.9181818178783057
+        "return": 0.918181818176266
       },
       "RCAX": {
         "startDate": "2026-05-27",
@@ -3658,32 +3738,32 @@
       "RCEL": {
         "startDate": "2026-08-06",
         "endDate": "2026-08-07",
-        "return": 0.6357894736849639
+        "return": 0.6357894736401304
       },
       "RCON": {
         "startDate": "2026-08-04",
         "endDate": "2026-08-05",
-        "return": -0.8452554745649387
+        "return": -0.8452554744599712
       },
       "RCT": {
         "startDate": "2026-04-10",
         "endDate": "2026-04-13",
-        "return": 0.7719298243784243
+        "return": 0.7719298245148662
       },
       "RDAC": {
         "startDate": "2026-04-28",
         "endDate": "2026-04-29",
-        "return": 3.1857142861562098
+        "return": 3.1857142856179292
       },
       "RDGT": {
         "startDate": "2026-03-23",
         "endDate": "2026-03-24",
-        "return": -0.9628770949698624
+        "return": -0.9628770949666204
       },
       "RDTL": {
         "startDate": "2026-10-29",
         "endDate": "2026-10-30",
-        "return": -0.5902934536860978
+        "return": -0.5902934536618728
       },
       "RDWU": {
         "startDate": "2026-05-22",
@@ -3693,12 +3773,12 @@
       "RECT": {
         "startDate": "2026-04-10",
         "endDate": "2026-04-13",
-        "return": 0.8583333335497292
+        "return": 0.8583333333594585
       },
       "REFR": {
         "startDate": "2026-09-17",
         "endDate": "2026-09-18",
-        "return": 0.6846870150025863
+        "return": 0.6846870151550828
       },
       "RENX": {
         "startDate": "2026-02-10",
@@ -3708,22 +3788,22 @@
       "REPL": {
         "startDate": "2026-07-29",
         "endDate": "2026-07-31",
-        "return": 1.070240295826446
+        "return": 1.0702402955608292
       },
       "RETO": {
         "startDate": "2026-09-14",
         "endDate": "2026-09-15",
-        "return": 6.762683678606637
+        "return": 6.762683681829176
       },
       "RFAI": {
         "startDate": "2026-08-20",
         "endDate": "2026-08-21",
-        "return": 3.556166535651289
+        "return": 3.556166535872075
       },
       "RGC": {
         "startDate": "2026-01-06",
         "endDate": "2026-01-07",
-        "return": 0.6009688162591997
+        "return": 0.600968816232935
       },
       "RGNT": {
         "startDate": "2026-06-12",
@@ -3733,142 +3813,132 @@
       "RGTU": {
         "startDate": "2026-05-20",
         "endDate": "2026-05-21",
-        "return": 0.601968289472544
+        "return": 0.6019682886183293
       },
       "RGTX": {
         "startDate": "2026-05-20",
         "endDate": "2026-05-21",
-        "return": 0.6095132745025735
+        "return": 0.6095132743263518
       },
       "RGTZ": {
         "startDate": "2026-05-20",
         "endDate": "2026-05-21",
-        "return": -0.6089795918653336
+        "return": -0.6089795918365188
       },
       "RILY": {
         "startDate": "2025-12-15",
         "endDate": "2025-12-16",
-        "return": 0.5376344086021505
+        "return": 0.5376344085349751
       },
       "RIME": {
         "startDate": "2026-02-12",
         "endDate": "2026-02-13",
-        "return": 2.222222222451955
+        "return": 2.2222222222222223
       },
       "RKLX": {
         "startDate": "2026-05-07",
         "endDate": "2026-05-08",
-        "return": 0.6770361991417337
-      },
-      "RKLZ": {
-        "startDate": "2026-05-07",
-        "endDate": "2026-05-08",
-        "return": -0.6845794393514598
+        "return": 0.6770361990953242
       },
       "RLMD": {
         "startDate": "2026-03-06",
         "endDate": "2026-03-09",
-        "return": 0.6112359550781905
+        "return": 0.6112359550230204
       },
       "RLYB": {
-        "startDate": "2026-05-01",
-        "endDate": "2026-05-04",
-        "return": 0.5005313496311139
+        "startDate": "2026-11-04",
+        "endDate": "2026-11-05",
+        "return": 0.9735849056819195
       },
       "RMCF": {
         "startDate": "2026-08-11",
         "endDate": "2026-08-12",
-        "return": 1.2602230486330042
+        "return": 1.2602230483801384
       },
       "RMSG": {
         "startDate": "2026-04-10",
         "endDate": "2026-04-13",
-        "return": 4.7507987212330836
+        "return": 4.7507987220447285
       },
       "RNA": {
         "startDate": "2026-02-25",
         "endDate": "2026-02-27",
-        "return": -0.797390109910847
+        "return": -0.797390109926369
       },
       "ROLR": {
         "startDate": "2026-01-13",
         "endDate": "2026-01-14",
-        "return": 4.366477272702464
+        "return": 4.366477272800311
       },
       "ROMA": {
         "startDate": "2026-01-20",
         "endDate": "2026-01-21",
-        "return": 0.6620689654136018
+        "return": 0.6620689655691896
       },
       "RPGL": {
         "startDate": "2026-01-28",
         "endDate": "2026-01-29",
-        "return": 1.7385904997530468
+        "return": 1.738590499997739
       },
       "RUBI": {
         "startDate": "2025-11-24",
         "endDate": "2025-11-25",
-        "return": 0.5422396856315206
+        "return": 0.5422396855687397
       },
       "RVNL": {
         "startDate": "2026-02-12",
         "endDate": "2026-02-13",
-        "return": 0.5298523806968849
+        "return": 0.5298523807718194
       },
       "RXT": {
         "startDate": "2026-02-17",
         "endDate": "2026-02-18",
-        "return": 2.26968973718409
+        "return": 2.26968973793846
       },
       "RYDE": {
         "startDate": "2026-02-27",
         "endDate": "2026-03-02",
-        "return": 0.9446845289067469
+        "return": 0.9446845291931378
       },
       "RYM": {
         "startDate": "2026-03-31",
         "endDate": "2026-04-01",
-        "return": 0.639344262308978
+        "return": 0.6393442622671863
       },
       "RYOJ": {
         "startDate": "2026-05-21",
         "endDate": "2026-05-22",
-        "return": 1.487562189180665
+        "return": 1.4875621892068511
       },
       "RZLT": {
         "startDate": "2025-12-10",
         "endDate": "2025-12-11",
-        "return": -0.8720292504825456
+        "return": -0.8720292504660688
       },
       "SAFX": {
         "startDate": "2026-01-26",
         "endDate": "2026-01-27",
-        "return": 1.0828114130079047
+        "return": 1.0828114131237734
       },
       "SBFM": {
         "startDate": "2026-05-15",
         "endDate": "2026-05-18",
-        "return": 0.7951425553164722
+        "return": 0.7951425554154936
       },
       "SCAG": {
         "startDate": "2026-06-04",
         "endDate": "2026-06-05",
-        "return": 1.9458420684835778
-      },
-      "SCKT": {
-        "startDate": "2026-08-07",
-        "endDate": "2026-08-10",
-        "return": 4.5167055166433565
+        "return": 1.9458420683962263
       },
       "SCNI": {
         "startDate": "2026-04-23",
         "endDate": "2026-04-24",
-        "return": 0.6162280704201293
+        "return": 0.6162280702516707
       },
       "SDA": {
         "startDate": "2026-11-05",
         "endDate": "2026-11-06",
-        "return": 1.4479843947357662
+        "return": 1.447984395854875
       },
       "SDEV": {
         "startDate": "2026-09-28",
@@ -3878,97 +3948,102 @@
       "SDOT": {
         "startDate": "2026-06-25",
         "endDate": "2026-06-26",
-        "return": 2.470873787100355
+        "return": 2.4708737864828447
+      },
+      "SEAT": {
+        "startDate": "2026-11-18",
+        "endDate": "2026-11-19",
+        "return": 0.6328124998081055
       },
       "SEGG": {
         "startDate": "2026-01-13",
         "endDate": "2026-01-14",
-        "return": 0.7990681422238859
+        "return": 0.799068142190628
       },
       "SER": {
         "startDate": "2026-03-18",
         "endDate": "2026-03-19",
-        "return": 0.937499999778711
-      },
-      "SHFS": {
-        "startDate": "2026-10-21",
-        "endDate": "2026-10-22",
-        "return": 1.2237353897866732
+        "return": 0.9375000001285154
       },
       "SIDU": {
         "startDate": "2025-12-19",
         "endDate": "2025-12-22",
-        "return": 0.9741379310926643
+        "return": 0.9741379309605918
       },
       "SION": {
         "startDate": "2026-08-07",
         "endDate": "2026-08-10",
-        "return": -0.9118338557896014
+        "return": -0.9118338557994029
       },
       "SKIN": {
         "startDate": "2026-11-05",
         "endDate": "2026-11-06",
-        "return": 0.5178743961709109
+        "return": 0.5178743961571435
       },
       "SKYQ": {
         "startDate": "2026-04-01",
         "endDate": "2026-04-02",
-        "return": 1.0158102767142476
+        "return": 1.0158102767610795
       },
       "SLE": {
         "startDate": "2026-08-17",
         "endDate": "2026-08-18",
-        "return": 0.8211920528015613
+        "return": 0.821192053109203
       },
       "SLGB": {
         "startDate": "2026-01-23",
         "endDate": "2026-01-26",
-        "return": 1.032786885416904
-      },
-      "SLMT": {
-        "startDate": "2025-11-19",
-        "endDate": "2025-11-20",
-        "return": -0.6373056994190958
+        "return": 1.0327868850822357
       },
       "SLN": {
         "startDate": "2026-10-16",
         "endDate": "2026-10-19",
-        "return": 1.2557603686565746
+        "return": 1.255760368573413
       },
       "SLND": {
         "startDate": "2026-07-16",
         "endDate": "2026-07-17",
-        "return": 0.6732716861732009
+        "return": 0.673271686340819
       },
       "SLQT": {
         "startDate": "2026-05-04",
         "endDate": "2026-05-05",
-        "return": 0.5242778118586711
+        "return": 0.5242778119745082
+      },
+      "SLS": {
+        "startDate": "2026-11-16",
+        "endDate": "2026-11-17",
+        "return": 1.563587684058727
+      },
+      "SLSN": {
+        "startDate": "2026-11-12",
+        "endDate": "2026-11-13",
+        "return": 0.672167216874499
       },
       "SLXN": {
         "startDate": "2026-05-19",
         "endDate": "2026-05-20",
-        "return": 0.9695167281684196
+        "return": 0.9695167286414228
       },
       "SMCC": {
         "startDate": "2026-01-26",
         "endDate": "2026-07-06",
-        "return": 2.7053080951395194
+        "return": 2.7053080949419956
       },
       "SMCL": {
         "startDate": "2026-03-19",
         "endDate": "2026-03-20",
-        "return": -0.6674418604018726
+        "return": -0.6674418604429443
       },
       "SMCX": {
         "startDate": "2026-03-19",
         "endDate": "2026-03-20",
-        "return": -0.665707593209944
+        "return": -0.6657075933149474
       },
       "SMCZ": {
         "startDate": "2026-03-19",
         "endDate": "2026-03-20",
-        "return": 0.6505352829563693
+        "return": 0.6505352831348927
       },
       "SMJF": {
         "startDate": "2026-08-26",
@@ -3978,22 +4053,22 @@
       "SMST": {
         "startDate": "2026-02-05",
         "endDate": "2026-02-06",
-        "return": -0.5234661859952716
+        "return": -0.5234661859665428
       },
       "SMTK": {
         "startDate": "2026-06-05",
         "endDate": "2026-06-08",
-        "return": 1.055297284187358
+        "return": 1.0552972840368335
       },
       "SMX": {
         "startDate": "2025-11-26",
         "endDate": "2025-11-28",
-        "return": 2.5080459768952768
+        "return": 2.508045977017712
       },
       "SNAL": {
         "startDate": "2026-04-13",
         "endDate": "2026-04-14",
-        "return": 3.509283819938479
+        "return": 3.5092838195895526
       },
       "SNDQ": {
         "startDate": "2026-07-29",
@@ -4008,17 +4083,17 @@
       "SNGX": {
         "startDate": "2026-04-27",
         "endDate": "2026-04-28",
-        "return": -0.7025441696113075
+        "return": -0.7025441696300001
       },
       "SNOU": {
         "startDate": "2026-05-27",
         "endDate": "2026-05-28",
-        "return": 0.7351054078572883
+        "return": 0.7351054077152184
       },
       "SNWV": {
         "startDate": "2026-11-04",
         "endDate": "2026-11-05",
-        "return": -0.6073298429222846
+        "return": -0.6073298429963836
       },
       "SNXX": {
         "startDate": "2026-07-29",
@@ -4028,22 +4103,22 @@
       "SOAR": {
         "startDate": "2026-09-25",
         "endDate": "2026-09-28",
-        "return": 0.7760445680176413
+        "return": 0.7760445685293937
       },
       "SOC": {
         "startDate": "2025-12-17",
         "endDate": "2025-12-18",
-        "return": 0.5624999999713542
+        "return": 0.5625000000151279
       },
       "SORA": {
         "startDate": "2026-01-30",
         "endDate": "2026-02-02",
-        "return": 0.5819209039731015
+        "return": 0.5819209038777842
       },
       "SOS": {
         "startDate": "2026-09-21",
         "endDate": "2026-09-22",
-        "return": -0.5462119240964041
+        "return": -0.5462119240494153
       },
       "SPCL": {
         "startDate": "2026-06-11",
@@ -4053,97 +4128,97 @@
       "SPCX": {
         "startDate": "2026-04-06",
         "endDate": "2026-06-15",
-        "return": 7.757961783406797
+        "return": 7.757961783161884
       },
       "SPHL": {
         "startDate": "2026-01-14",
         "endDate": "2026-01-15",
-        "return": 6.73777777706447
+        "return": 6.73777777746234
       },
       "SPRC": {
         "startDate": "2026-05-27",
         "endDate": "2026-05-28",
-        "return": 1.4031890660754347
-      },
-      "SPRU": {
-        "startDate": "2025-11-11",
-        "endDate": "2025-11-12",
-        "return": 0.547540983607971
+        "return": 1.4031890662798112
       },
       "SPWR": {
         "startDate": "2026-09-02",
         "endDate": "2026-09-03",
-        "return": 0.5820543091354304
+        "return": 0.5820543087724994
       },
       "SRXH": {
         "startDate": "2026-06-23",
         "endDate": "2026-07-06",
-        "return": -0.6655641309610405
+        "return": -0.6655641308642013
       },
       "SRZN": {
         "startDate": "2026-09-23",
         "endDate": "2026-09-24",
-        "return": 1.0841584158350743
+        "return": 1.084158415798651
       },
       "SSM": {
         "startDate": "2026-09-30",
         "endDate": "2026-10-01",
-        "return": 0.973214285768979
+        "return": 0.9732142857303812
       },
       "SST": {
         "startDate": "2026-03-26",
         "endDate": "2026-03-27",
-        "return": 1.4233576645534232
-      },
-      "SSTI": {
-        "startDate": "2026-09-28",
-        "endDate": "2026-09-29",
-        "return": 0.5009140768320566
+        "return": 1.4233576644748043
       },
       "STAK": {
         "startDate": "2026-07-23",
         "endDate": "2026-07-24",
-        "return": 6.022727272668907
+        "return": 6.022727272706475
       },
       "STEX": {
         "startDate": "2026-04-30",
         "endDate": "2026-05-01",
-        "return": 0.5420805015232668
+        "return": 0.5420805016116925
       },
       "STFS": {
         "startDate": "2026-05-05",
         "endDate": "2026-05-06",
-        "return": 0.9652605458736183
+        "return": 0.9652605460345816
       },
       "STG": {
         "startDate": "2026-05-28",
         "endDate": "2026-05-29",
-        "return": 1.2573529412972748
+        "return": 1.2573529411004394
       },
       "STI": {
         "startDate": "2026-06-03",
         "endDate": "2026-06-04",
-        "return": 3.5059523809523814
+        "return": 3.5059523807505917
       },
       "STKH": {
         "startDate": "2026-07-27",
         "endDate": "2026-07-28",
-        "return": 1.666666666666667
+        "return": 1.666666666077778
       },
       "STRL": {
         "startDate": "2026-05-04",
         "endDate": "2026-05-05",
-        "return": 0.5222194942063989
+        "return": 0.5222194942638734
+      },
+      "SUIL": {
+        "startDate": "2026-09-18",
+        "endDate": "2026-09-21",
+        "return": 0.5364864863916388
       },
       "SUNE": {
         "startDate": "2026-06-05",
         "endDate": "2026-06-08",
-        "return": 4.203539823312938
+        "return": 4.203539822947952
       },
       "SVCO": {
         "startDate": "2026-03-12",
         "endDate": "2026-03-13",
-        "return": 0.5242424242406281
+        "return": 0.5242424242666668
+      },
+      "SVRE": {
+        "startDate": "2026-11-17",
+        "endDate": "2026-11-18",
+        "return": 1.1100536867279898
       },
       "SVRN": {
         "startDate": "2026-03-25",
@@ -4153,57 +4228,57 @@
       "SWVL": {
         "startDate": "2026-08-24",
         "endDate": "2026-08-25",
-        "return": 0.5034013605386829
+        "return": 0.5034013605714287
       },
       "SXTC": {
         "startDate": "2026-10-06",
         "endDate": "2026-10-07",
-        "return": 1.2640005051905585
+        "return": 1.2640014564742734
       },
       "SXTP": {
         "startDate": "2026-01-21",
         "endDate": "2026-01-22",
-        "return": 1.5200000000207998
+        "return": 1.5199999997980003
       },
       "SYNX": {
         "startDate": "2026-03-05",
         "endDate": "2026-03-06",
-        "return": 0.5798420157859898
+        "return": 0.5798420158400972
       },
       "TANH": {
         "startDate": "2026-10-21",
         "endDate": "2026-10-22",
-        "return": 1.8183881949055798
+        "return": 1.8183881953930414
       },
       "TC": {
         "startDate": "2026-06-30",
         "endDate": "2026-07-01",
-        "return": 1.5945945944590219
+        "return": 1.594594593389497
       },
       "TCRT": {
         "startDate": "2026-10-12",
         "endDate": "2026-10-13",
-        "return": 1.8857142857276736
+        "return": 1.8857142857239455
       },
       "TCX": {
         "startDate": "2026-07-30",
         "endDate": "2026-07-31",
-        "return": 0.5917525771973058
+        "return": 0.5917525774769306
       },
       "TDIC": {
         "startDate": "2026-05-12",
         "endDate": "2026-05-13",
-        "return": 8.766949152588117
+        "return": 8.766949152447207
       },
       "TDUP": {
         "startDate": "2026-08-05",
         "endDate": "2026-08-06",
-        "return": -0.504777070074071
+        "return": -0.5047770700329872
       },
       "TENX": {
         "startDate": "2026-08-07",
         "endDate": "2026-08-10",
-        "return": -0.8976934523635215
+        "return": -0.8976934524059271
       },
       "TGE": {
         "startDate": "2026-09-29",
@@ -4213,62 +4288,62 @@
       "TGHL": {
         "startDate": "2026-05-29",
         "endDate": "2026-06-01",
-        "return": 2.8815411157905833
+        "return": 2.881541115288583
       },
       "TGL": {
         "startDate": "2025-12-04",
         "endDate": "2025-12-05",
-        "return": 2.764427345603435
+        "return": 2.7644273455102453
       },
       "THH": {
         "startDate": "2026-01-12",
         "endDate": "2026-01-13",
-        "return": 1.3831168830983622
+        "return": 1.3831168831191518
+      },
+      "TLIH": {
+        "startDate": "2026-04-30",
+        "endDate": "2026-05-01",
+        "return": 0.5080346106493019
       },
       "TMDE": {
         "startDate": "2026-02-27",
         "endDate": "2026-03-02",
-        "return": 2.3181522446983323
+        "return": 2.3181522446913365
       },
       "TNGX": {
         "startDate": "2026-06-05",
         "endDate": "2026-06-08",
-        "return": 0.5296735905078012
+        "return": 0.5296735904876022
       },
       "TNMG": {
         "startDate": "2026-06-26",
         "endDate": "2026-06-29",
-        "return": 1.0696721315356825
+        "return": 1.0696721309866164
       },
       "TNON": {
         "startDate": "2026-09-09",
         "endDate": "2026-09-10",
-        "return": 1.1721311474328138
-      },
-      "TOPP": {
-        "startDate": "2026-05-27",
-        "endDate": "2026-05-28",
-        "return": 0.7857142857142858
+        "return": 1.1721311475409837
       },
       "TORO": {
         "startDate": "2026-04-21",
         "endDate": "2026-04-22",
-        "return": 0.7276214834308872
+        "return": 0.7276214832875707
       },
       "TOVX": {
         "startDate": "2026-04-17",
         "endDate": "2026-04-20",
-        "return": 0.594090202092683
+        "return": 0.5940902022238133
       },
       "TPET": {
         "startDate": "2026-02-27",
         "endDate": "2026-03-02",
-        "return": 1.666666666447548
+        "return": 1.6666666664634282
       },
       "TPST": {
         "startDate": "2026-01-29",
         "endDate": "2026-01-30",
-        "return": 0.9359430609235042
+        "return": 0.9359430605988881
       },
       "TRAX": {
         "startDate": "2026-07-08",
@@ -4278,32 +4353,37 @@
       "TRDA": {
         "startDate": "2026-05-06",
         "endDate": "2026-05-07",
-        "return": -0.5726762320530048
+        "return": -0.5726762320834353
       },
       "TRT": {
         "startDate": "2026-04-22",
         "endDate": "2026-04-23",
-        "return": 0.6682808716561686
+        "return": 0.668280871695655
       },
       "TRUG": {
         "startDate": "2026-09-10",
         "endDate": "2026-09-11",
-        "return": 0.7613912135318976
+        "return": 0.7613912090592188
+      },
+      "TTEC": {
+        "startDate": "2026-11-09",
+        "endDate": "2026-11-10",
+        "return": 0.7204301074346322
       },
       "TURB": {
         "startDate": "2026-03-02",
         "endDate": "2026-03-03",
-        "return": 1.10218978111828
+        "return": 1.1021897811285628
       },
       "TVRD": {
         "startDate": "2026-07-07",
         "endDate": "2026-07-08",
-        "return": 0.6129032257244535
+        "return": 0.6129032258700522
       },
       "TWG": {
         "startDate": "2025-12-05",
         "endDate": "2025-12-08",
-        "return": 2.6622296171843645
+        "return": 2.662229617472278
       },
       "TXXS": {
         "startDate": "2026-05-08",
@@ -4313,57 +4393,52 @@
       "UAVS": {
         "startDate": "2025-12-31",
         "endDate": "2026-01-02",
-        "return": 0.5114278693508056
+        "return": 0.5114278691822001
       },
       "UCAR": {
         "startDate": "2026-04-07",
         "endDate": "2026-04-08",
-        "return": 3.3162858137798015
+        "return": 3.3162858169914307
       },
       "UFG": {
         "startDate": "2026-01-02",
         "endDate": "2026-01-05",
-        "return": 0.8758620689568704
+        "return": 0.8758620690365662
       },
       "ULBI": {
         "startDate": "2026-10-27",
         "endDate": "2026-10-28",
-        "return": 1.4544025158779958
+        "return": 1.4544025158250098
       },
       "UMAC": {
         "startDate": "2026-05-27",
         "endDate": "2026-05-28",
-        "return": 0.5719596388572497
+        "return": 0.5719596388472394
       },
       "UNX": {
         "startDate": "2026-02-10",
         "endDate": "2026-02-11",
-        "return": -0.5494978478341629
+        "return": -0.5494978479413862
       },
       "UPC": {
         "startDate": "2026-06-26",
         "endDate": "2026-06-29",
-        "return": 3.1148648647826063
-      },
-      "UTZ": {
-        "startDate": "2026-07-20",
-        "endDate": "2026-07-21",
-        "return": 0.8872483222548782
+        "return": 3.114864864934373
       },
       "UVIX": {
         "startDate": "2026-11-04",
         "endDate": "2026-11-05",
-        "return": 0.6115977049998105
+        "return": 0.6115977045279477
       },
       "VATE": {
         "startDate": "2026-08-06",
         "endDate": "2026-08-07",
-        "return": 0.6342780026787433
+        "return": 0.6342780026667934
       },
       "VCIG": {
         "startDate": "2026-10-30",
         "endDate": "2026-11-02",
-        "return": 1.6840332854546602
+        "return": 1.6840339074406483
       },
       "VCX": {
         "startDate": "2026-03-23",
@@ -4373,162 +4448,177 @@
       "VCYT": {
         "startDate": "2026-11-04",
         "endDate": "2026-11-05",
-        "return": -0.5430312262379329
+        "return": -0.5430312261943893
       },
       "VEEA": {
         "startDate": "2026-09-14",
         "endDate": "2026-09-15",
-        "return": 1.4934497814728727
+        "return": 1.4934497813662704
       },
       "VEEE": {
         "startDate": "2026-07-10",
         "endDate": "2026-07-13",
-        "return": 4.157676347150113
+        "return": 4.157676349412501
       },
       "VELO": {
         "startDate": "2025-12-10",
         "endDate": "2025-12-11",
-        "return": 0.5558139535154443
+        "return": 0.5558139534777105
       },
       "VERU": {
         "startDate": "2026-06-03",
         "endDate": "2026-06-04",
-        "return": 0.87999999994176
+        "return": 0.8799999998889956
+      },
+      "VIDA": {
+        "startDate": "2026-05-19",
+        "endDate": "2026-05-20",
+        "return": 0.8122270741572128
       },
       "VIOT": {
         "startDate": "2026-09-01",
         "endDate": "2026-09-02",
-        "return": 0.836376766749868
+        "return": 0.8363767664780228
       },
       "VIVS": {
-        "startDate": "2026-01-29",
-        "endDate": "2026-01-30",
-        "return": 0.7176470586977368
+        "startDate": "2026-11-18",
+        "endDate": "2026-11-19",
+        "return": 1.429166664737778
       },
       "VLN": {
         "startDate": "2026-01-08",
         "endDate": "2026-01-09",
-        "return": 0.5897435897000001
+        "return": 0.5897435897015779
       },
       "VMAR": {
         "startDate": "2025-12-15",
         "endDate": "2025-12-16",
-        "return": 1.5677453302152404
+        "return": 1.5677453305929685
       },
       "VRAX": {
         "startDate": "2026-07-08",
         "endDate": "2026-07-09",
-        "return": 1.0000000003933178
+        "return": 0.9999999996841196
       },
       "VRRM": {
         "startDate": "2026-05-26",
         "endDate": "2026-05-27",
-        "return": -0.7056574924348176
+        "return": -0.7056574923197472
       },
       "VSA": {
         "startDate": "2026-03-25",
         "endDate": "2026-03-26",
-        "return": 1.4035087449676826
+        "return": 1.4035087731298859
       },
       "VTGN": {
         "startDate": "2025-12-16",
         "endDate": "2025-12-17",
-        "return": -0.8025229357541015
+        "return": -0.8025229357467861
+      },
+      "VTSI": {
+        "startDate": "2026-11-12",
+        "endDate": "2026-11-13",
+        "return": 0.6183206106801322
+      },
+      "VWAV": {
+        "startDate": "2026-11-19",
+        "endDate": "2026-11-20",
+        "return": -0.7246070175204955
       },
       "WBUY": {
         "startDate": "2025-12-05",
         "endDate": "2025-12-08",
-        "return": 1.0609137055157873
+        "return": 1.060913705646525
       },
       "WCT": {
         "startDate": "2026-06-02",
         "endDate": "2026-06-03",
-        "return": 1.7934782609128783
+        "return": 1.7934782607424977
       },
       "WEED": {
         "startDate": "2025-12-11",
         "endDate": "2025-12-12",
-        "return": 0.5565457897304711
+        "return": 0.5565457898891075
       },
       "WETO": {
         "startDate": "2026-07-30",
         "endDate": "2026-07-31",
-        "return": 2.000000003833333
+        "return": 2.0
       },
       "WFF": {
         "startDate": "2026-10-08",
         "endDate": "2026-10-09",
-        "return": 4.995121951055774
+        "return": 4.99512195094241
       },
       "WHLR": {
         "startDate": "2026-09-22",
         "endDate": "2026-09-23",
-        "return": 1.9090894398293305
+        "return": 1.9090924665601614
       },
       "WLDS": {
         "startDate": "2026-07-23",
         "endDate": "2026-07-24",
-        "return": 0.5829596412862275
+        "return": 0.5829596414950431
       },
       "WNW": {
         "startDate": "2026-05-18",
         "endDate": "2026-05-19",
-        "return": 0.9709543578094388
+        "return": 0.9709543610634666
       },
       "WOK": {
         "startDate": "2026-05-08",
         "endDate": "2026-05-11",
-        "return": 2.062500007089844
+        "return": 2.062500020625001
       },
       "WSHP": {
-        "startDate": "2025-11-18",
-        "endDate": "2025-11-19",
-        "return": 5.06060606087454
+        "startDate": "2026-04-15",
+        "endDate": "2026-04-16",
+        "return": 0.7354014602012149
       },
       "WVE": {
         "startDate": "2025-12-05",
         "endDate": "2025-12-08",
-        "return": 1.4726301735921434
+        "return": 1.472630173431941
       },
       "WWR": {
         "startDate": "2026-08-06",
         "endDate": "2026-08-07",
-        "return": 0.8776309347922628
+        "return": 0.8776309351039961
       },
       "WXM": {
         "startDate": "2026-08-10",
         "endDate": "2026-08-11",
-        "return": 0.9750000000796248
+        "return": 0.974999999898825
       },
       "WYHG": {
         "startDate": "2026-08-05",
         "endDate": "2026-08-06",
-        "return": 1.94258516434317
+        "return": 1.942585164366681
       },
       "WYY": {
         "startDate": "2026-09-24",
         "endDate": "2026-09-25",
-        "return": -0.5058717253964612
+        "return": -0.5058717254018814
       },
       "XAIR": {
         "startDate": "2026-01-12",
         "endDate": "2026-01-13",
-        "return": 1.5000000000987446
+        "return": 1.4999999998595892
       },
       "XCH": {
         "startDate": "2026-06-22",
         "endDate": "2026-06-23",
-        "return": 0.5229191796701158
+        "return": 0.5229191797512192
       },
       "XHG": {
         "startDate": "2026-08-12",
         "endDate": "2026-08-13",
-        "return": 3.480384657477786
+        "return": 3.480384657191939
       },
       "XHLD": {
         "startDate": "2026-08-05",
         "endDate": "2026-08-06",
-        "return": 2.5257214552449216
+        "return": 2.5257214556842427
       },
       "XNDU": {
         "startDate": "2026-04-14",
@@ -4538,82 +4628,82 @@
       "XOS": {
         "startDate": "2026-06-02",
         "endDate": "2026-06-03",
-        "return": 2.3452914798425266
+        "return": 2.3452914799412516
       },
       "XPON": {
         "startDate": "2026-08-21",
         "endDate": "2026-08-24",
-        "return": 0.8049490533959203
+        "return": 0.8049490538257114
       },
       "XRPN": {
         "startDate": "2026-10-01",
         "endDate": "2026-10-02",
-        "return": 0.6824583866837388
+        "return": 0.6824583867282443
       },
       "XTLB": {
         "startDate": "2025-12-23",
         "endDate": "2025-12-24",
-        "return": -0.7490717029449423
+        "return": -0.7490717029619185
       },
       "XWEL": {
         "startDate": "2026-02-24",
         "endDate": "2026-02-25",
-        "return": 2.2010582013969375
+        "return": 2.2010582009669553
       },
       "XXII": {
         "startDate": "2026-10-23",
         "endDate": "2026-10-26",
-        "return": -0.5528578707825886
+        "return": -0.5528578321175622
       },
       "YAAS": {
         "startDate": "2026-04-24",
         "endDate": "2026-04-27",
-        "return": 1.496234129696481
+        "return": 1.4962341293578931
       },
       "YCBD": {
         "startDate": "2025-12-11",
         "endDate": "2025-12-12",
-        "return": 0.9017432646465375
+        "return": 0.9017432646296684
       },
       "YDDL": {
         "startDate": "2026-04-09",
         "endDate": "2026-04-10",
-        "return": -0.6290438533558684
+        "return": -0.6290438533535471
       },
       "YHC": {
         "startDate": "2026-06-29",
         "endDate": "2026-06-30",
-        "return": -0.9150537634187182
+        "return": -0.9150537634780371
       },
       "YJ": {
         "startDate": "2026-08-06",
         "endDate": "2026-08-07",
-        "return": 1.7642276423626813
+        "return": 1.7642276422764227
       },
       "YMAT": {
         "startDate": "2026-05-22",
         "endDate": "2026-05-26",
-        "return": 2.0316344465771334
+        "return": 2.0316344463168234
       },
       "YOUL": {
         "startDate": "2026-06-08",
         "endDate": "2026-06-09",
-        "return": 2.059103059494454
+        "return": 2.05910305906777
       },
       "YRD": {
         "startDate": "2026-07-01",
         "endDate": "2026-07-02",
-        "return": 0.5968063876749405
+        "return": 0.5968063877040242
       },
       "YXT": {
         "startDate": "2026-08-03",
         "endDate": "2026-08-05",
-        "return": 8.011538459890355
+        "return": 8.011538461192554
       },
       "YYAI": {
         "startDate": "2026-07-24",
         "endDate": "2026-07-27",
-        "return": -0.7350993379431078
+        "return": -0.7350993376825438
       },
       "ZBAO": {
         "startDate": "2026-02-27",
@@ -4623,22 +4713,27 @@
       "ZBIO": {
         "startDate": "2026-01-02",
         "endDate": "2026-01-05",
-        "return": -0.5185507245952465
+        "return": -0.5185507246257385
       },
       "ZCMD": {
         "startDate": "2026-07-21",
         "endDate": "2026-07-22",
-        "return": 1.9183673595815076
+        "return": 1.9183673352755455
       },
       "ZEO": {
         "startDate": "2026-09-21",
         "endDate": "2026-09-22",
-        "return": 0.5703751198632507
+        "return": 0.570375120547636
+      },
+      "ZIP": {
+        "startDate": "2026-11-09",
+        "endDate": "2026-11-10",
+        "return": 0.5361305361421016
       },
       "ZNB": {
         "startDate": "2026-11-04",
         "endDate": "2026-11-05",
-        "return": 0.7202571804468529
+        "return": 0.7202571640326316
       },
       "ZNTL": {
         "startDate": "2026-04-08",
@@ -4648,7 +4743,7 @@
       "ZONE": {
         "startDate": "2026-08-10",
         "endDate": "2026-08-11",
-        "return": -0.5478510028850649
+        "return": -0.5478510028943271
       },
       "ZSTK": {
         "startDate": "2026-08-18",
@@ -4660,283 +4755,313 @@
         "endDate": "2026-09-16",
         "return": 0.7533432390433179
       },
+      "ZURA": {
+        "startDate": "2026-11-06",
+        "endDate": "2026-11-09",
+        "return": -0.6968215158946145
+      },
       "ZYBT": {
         "startDate": "2026-07-17",
         "endDate": "2026-07-20",
-        "return": 10.475644699820954
+        "return": 10.475644697769615
       }
     }
   },
   "treasury": {
     "series": "DGS10",
-    "startDate": "2025-11-06",
-    "endDate": "2026-11-06",
+    "startDate": "2025-11-20",
+    "endDate": "2026-11-20",
     "observations": 250,
     "source": "https://fred.stlouisfed.org/series/DGS10"
   },
   "comparison": {
-    "previousAsOf": "2026-10-23",
+    "previousAsOf": "2026-11-06",
     "coverageAdded": [
-      "ACVU",
-      "ACYS",
-      "AIFC",
-      "ALP",
-      "AMA",
-      "AVLN",
-      "AXIN",
-      "BCSS",
-      "BESO",
-      "BGDE",
-      "BIXI",
-      "CLBR",
-      "CMAY",
-      "COAG",
-      "CPBI",
-      "CRY",
-      "CTW",
-      "DAAQ",
-      "DDFY",
-      "DDTY",
-      "DETX",
-      "DGAP",
-      "EFOR",
-      "ELMT",
-      "EMFI",
-      "FABC",
-      "FACT",
-      "FEMG",
-      "FEMV",
-      "FIYY",
-      "FNRN",
-      "FSEG",
-      "FSEV",
-      "GRF",
-      "HCAC",
-      "HKD",
-      "HYGM",
-      "INBX",
-      "INTS",
-      "JELH",
-      "JELM",
-      "KCHV",
-      "KFFB",
-      "KFII",
-      "LBTYB",
-      "LITZ",
-      "LQDM",
-      "LRN",
-      "MAUG",
-      "MAYC",
-      "MBVI",
-      "MFEB",
-      "MFI",
-      "MHIG",
-      "MHIP",
-      "MMAY",
-      "MNVR",
-      "MPWX",
-      "MTC",
-      "MWG",
-      "NEUP",
-      "NHP",
-      "NNNN",
-      "OTGA",
-      "PPBT",
-      "PRLD",
-      "PS",
-      "PSUS",
-      "PUMP",
-      "QQMY",
-      "QXL",
-      "RANI",
-      "RHLD",
-      "SAAQ",
-      "SBMT",
-      "SLDP",
-      "SPTX",
-      "SRL",
-      "SSMG",
-      "STXL",
-      "STXX",
-      "TOAO",
-      "TXXH",
-      "UCOP",
-      "UFOX",
-      "UPAL",
-      "UPLT",
-      "VBIO",
-      "WCMG",
-      "WR",
-      "WRTH",
-      "XE",
-      "XEY",
-      "YSWY",
-      "ZSQR"
-    ],
-    "coverageRemoved": [
-      "ABOS",
-      "ADIL",
-      "AFRU",
+      "AAOG",
+      "AGIO",
+      "AGNT",
+      "AIAI",
+      "ALDB",
       "ALF",
+      "AMAU",
       "AMBO",
-      "APPX",
-      "ARI",
-      "BDSX",
-      "BMHL",
-      "CBZ",
-      "CCXI",
-      "CDEI",
-      "CDLR",
-      "CDT",
-      "CENN",
+      "AMKL",
+      "AMPU",
+      "APDB",
+      "ATC",
+      "AV",
+      "AYA",
+      "BAY",
+      "BHYP",
+      "BIOY",
+      "BLCK",
+      "BLRK",
+      "BOT",
+      "BREW",
+      "BRUN",
+      "BUYB",
+      "BXDC",
+      "BZZ",
+      "CATG",
+      "CBOT",
+      "CBRG",
+      "CBRS",
       "CEPV",
       "CHNR",
-      "CMTG",
+      "CHRN",
+      "CIEG",
+      "CLOO",
+      "CLUB",
+      "CMAG",
+      "COGT",
+      "COHH",
+      "CQTM",
+      "CTMA",
+      "DIPR",
+      "DNMX",
+      "DOCK",
       "DRDB",
-      "DRUG",
-      "DUOG",
-      "DVAL",
-      "EGHA",
+      "DUKR",
+      "DUSG",
+      "EMMY",
+      "ENHA",
       "EQS",
-      "FLYT",
+      "EROK",
+      "EUV",
+      "EVOX",
+      "EXYN",
+      "EYES",
+      "FINY",
+      "FRVO",
+      "GASZ",
       "GDEV",
-      "GFGF",
-      "GOGO",
+      "GLAM",
+      "GMRS",
+      "GNMX",
+      "GOVM",
+      "GTND",
+      "HAWK",
       "HCMA",
-      "IBAC",
-      "INDV",
-      "INO",
-      "INTW",
-      "KBAB",
-      "KBDU",
-      "KCAI",
-      "KHYB",
-      "KJD",
-      "KMLI",
-      "KPDD",
-      "KVUE",
-      "LGHT",
-      "LINT",
+      "HMAY",
+      "HULL",
+      "IDMY",
+      "JADB",
+      "JOUL",
+      "JUDB",
+      "KMCA",
+      "KRRO",
+      "KYC",
+      "LATR",
+      "LEND",
+      "LKFT",
+      "LOHA",
+      "LPBB",
+      "LQID",
       "LRE",
-      "LXP",
-      "MEGL",
-      "MERC",
-      "MGPI",
-      "MNTN",
+      "MESH",
+      "MGYR",
+      "MLAA",
+      "MOBI",
       "MOLN",
-      "MSGS",
-      "MULT",
-      "NATH",
+      "MSGM",
+      "MSR",
       "NICM",
-      "NOWL",
-      "NXTI",
-      "PCR",
+      "NICO",
+      "NISM",
+      "NYNY",
+      "NYYY",
+      "OCDB",
+      "ODDZ",
+      "ODTX",
+      "OLMA",
+      "ONT",
+      "PACS",
+      "PAII",
+      "PCEB",
       "PETZ",
-      "PLCE",
-      "PMN",
+      "PLGO",
       "POLE",
+      "PSAI",
+      "PTNT",
+      "QMY",
       "QSEA",
-      "RAMP",
+      "QVOL",
       "RDAG",
-      "RDTL",
-      "SBTU",
-      "SDA",
+      "REA",
+      "RSIT",
+      "RTB",
+      "SCMY",
       "SIMA",
-      "SKIN",
-      "SNWV",
-      "TESL",
+      "SLMT",
+      "SMCP",
+      "SNDG",
+      "SPRU",
+      "SSCP",
+      "STXU",
+      "STYL",
+      "SUJA",
+      "TCAN",
+      "TECY",
       "THCH",
-      "TOT",
-      "ULBI",
-      "USE",
-      "USFI",
-      "UVIX",
-      "VCYT",
-      "WEAV",
-      "WPRT",
-      "WTIB",
-      "XXII",
+      "THYP",
+      "TKNS",
+      "TPFC",
+      "TPFG",
+      "TPFI",
+      "VAIE",
+      "WARP",
+      "WATS",
+      "WDAI",
+      "WDIG",
+      "WDRN",
+      "WNDR",
+      "WSE",
+      "XA",
+      "XNDX",
+      "XOVL",
+      "YUNG",
       "ZKIN"
     ],
+    "coverageRemoved": [
+      "ACH",
+      "ACHV",
+      "ADXN",
+      "AIRI",
+      "APRE",
+      "ARKR",
+      "ASTN",
+      "ATCH",
+      "BGM",
+      "BKH",
+      "CDNL",
+      "CKX",
+      "CPBI",
+      "CRAC",
+      "CYAB",
+      "DDC",
+      "DMAA",
+      "ELLO",
+      "ENJ",
+      "FDFF",
+      "FDIF",
+      "FMED",
+      "FMET",
+      "FPRO",
+      "GDHG",
+      "GMMA",
+      "HAUS",
+      "ICMB",
+      "IHRT",
+      "ITGR",
+      "ITP",
+      "KFII",
+      "KOYN",
+      "LXFR",
+      "MACI",
+      "MEMY",
+      "MNTK",
+      "MRKR",
+      "MSS",
+      "MVST",
+      "NNOX",
+      "NWE",
+      "OPTT",
+      "PCRX",
+      "PSQH",
+      "PTOR",
+      "REAI",
+      "ROKU",
+      "SEAT",
+      "SHNY",
+      "SLS",
+      "SLSN",
+      "STSM",
+      "SVRE",
+      "TACH",
+      "TCBI",
+      "TLDR",
+      "TTEC",
+      "ULTI",
+      "USG",
+      "VBNK",
+      "VTSI",
+      "VWAV",
+      "WZRD",
+      "ZIP",
+      "ZURA"
+    ],
     "quarantineAdded": [
-      "ABOS",
-      "APPX",
-      "ARI",
-      "ASPC",
-      "AXTX",
-      "AZTR",
-      "BDSX",
-      "CDLR",
-      "CDT",
-      "CENN",
-      "CMTG",
-      "DRUG",
-      "DUOG",
-      "FLYT",
-      "GOGO",
-      "GSIW",
-      "INO",
-      "INTJ",
-      "INTW",
-      "KEEX",
-      "LABT",
-      "LINT",
-      "MEGL",
-      "MERC",
-      "MNTN",
-      "NOWL",
-      "PLCE",
-      "PLSM",
-      "PMN",
-      "POEL",
-      "RDTL",
-      "SDA",
-      "SKIN",
-      "SNDQ",
-      "SNWV",
-      "TRAX",
-      "ULBI",
-      "UVIX",
-      "VCYT",
-      "XXII",
-      "ZONE"
+      "ADXN",
+      "AIRI",
+      "APRE",
+      "AVAZ",
+      "AXTU",
+      "CDNL",
+      "CKX",
+      "CYAB",
+      "EGG",
+      "GDHG",
+      "ICMB",
+      "IHRT",
+      "IOTR",
+      "LXEH",
+      "MACI",
+      "MNTK",
+      "MRKR",
+      "MSS",
+      "MVST",
+      "MWC",
+      "NNOX",
+      "OPTT",
+      "SEAT",
+      "SLS",
+      "SLSN",
+      "SUIL",
+      "SVRE",
+      "TLIH",
+      "TTEC",
+      "VIDA",
+      "VTSI",
+      "VWAV",
+      "ZIP",
+      "ZURA"
     ],
     "quarantineRemoved": [
-      "BWMN",
-      "EGG",
-      "GCDT",
-      "GCTK",
-      "GNTA",
-      "HKD",
-      "INBX",
-      "INTS",
-      "IOTR",
-      "LNAI",
-      "LRN",
-      "LXEH",
-      "MLEC",
-      "MSGY",
-      "MTC",
-      "NEUP",
-      "NNNN",
-      "PAPL",
-      "PHOE",
-      "PPBT",
-      "PRLD",
-      "PUMP",
-      "RANI",
-      "RHLD",
-      "SLDP",
-      "TLIH",
-      "VSME"
+      "AGIO",
+      "ARI",
+      "CLGN",
+      "COGT",
+      "DVLT",
+      "EZRA",
+      "GSIW",
+      "IBO",
+      "INM",
+      "KNRX",
+      "KPTI",
+      "KRRO",
+      "MERC",
+      "MSGM",
+      "NXXT",
+      "OLMA",
+      "PACS",
+      "PLCE",
+      "PTLE",
+      "RKLZ",
+      "SCKT",
+      "SHFS",
+      "SLMT",
+      "SPRU",
+      "SSTI",
+      "TOPP",
+      "UTZ"
     ],
     "revisedReturns": {
-      "AKO.B": {
+      "KT": {
         "changedIntervals": 1,
         "largestRevision": {
-          "startDate": "2026-10-22",
-          "endDate": "2026-10-23",
-          "returnDifference": 0.008244252014542042
+          "startDate": "2026-10-27",
+          "endDate": "2026-10-28",
+          "returnDifference": 0.013320665025652878
         }
       }
     },
